@@ -1,0 +1,13 @@
+interface:
+  display_name: "Namoo Visual Report"
+  short_description: "Turn mixed materials into visual HTML reports"
+  default_prompt: "Render and validate this material with $namoo-visual-report; upload only on request."
+compatibility:
+  canonical_format: "agent-skills"
+  adapter_targets: ["openai", "claude", "generic", "agent-skills-compatible", "vscode"]
+  activation: {mode: "automatic"}
+  execution: {context: "inline", shell: "python3", runtime_skills: "none"}
+  trust: {source: "local", fetched_content: "untrusted", remote_inline_execution: "forbid"}
+  permissions: {read: "user materials", write: "new report artifacts", network: "authorized fetch and explicit uploads", secret_exposure: "forbid"}
+  degradation: {no_image_provider: "inline or local", no_browser: "structural checks plus visual gap", no_quickshare: "local HTML", unsupported_document: "request export or paste"}
+gates: [fidelity, closed-ir, explicit-assets, browser-or-gap, explicit-publish]

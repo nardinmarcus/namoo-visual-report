@@ -1,0 +1,2496 @@
+{
+  "ok": true,
+  "complete": true,
+  "researched_at": "2026-11-26",
+  "queries": [
+    "visual HTML report generator",
+    "document to visual report",
+    "data storytelling HTML report",
+    "meeting notes visual report"
+  ],
+  "metric_semantics": {
+    "skills_sh_installs": "ecosystem install telemetry; not ratings or correctness",
+    "skillsmp_repo_stars": "GitHub repository stars; not installs, ratings, or skill-specific quality",
+    "cross_catalog_score": "not calculated; metrics remain separate"
+  },
+  "query_runs": [
+    {
+      "query": "visual HTML report generator",
+      "skills_sh": "ok",
+      "skillsmp": "ok",
+      "skills_sh_candidates": 6,
+      "skillsmp_candidates": 6
+    },
+    {
+      "query": "document to visual report",
+      "skills_sh": "ok",
+      "skillsmp": "ok",
+      "skills_sh_candidates": 38,
+      "skillsmp_candidates": 10
+    },
+    {
+      "query": "data storytelling HTML report",
+      "skills_sh": "ok",
+      "skillsmp": "ok",
+      "skills_sh_candidates": 22,
+      "skillsmp_candidates": 8
+    },
+    {
+      "query": "meeting notes visual report",
+      "skills_sh": "ok",
+      "skillsmp": "ok",
+      "skills_sh_candidates": 11,
+      "skillsmp_candidates": 9
+    }
+  ],
+  "candidate_family_count": 106,
+  "candidates": [
+    {
+      "family_key": "heygen-com/hyperframes:hyperframes",
+      "queries": [
+        "data storytelling HTML report",
+        "visual HTML report generator"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "visual HTML report generator",
+        "owner_repo": "heygen-com/hyperframes",
+        "skill_name": "hyperframes",
+        "family_key": "heygen-com/hyperframes:hyperframes",
+        "skills_sh_installs": 1700000,
+        "skills_sh_installs_display": "1.7M",
+        "skills_sh_url": "https://skills.sh/heygen-com/hyperframes/hyperframes"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "anthropics/skills:xlsx",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "anthropics/skills",
+        "skill_name": "xlsx",
+        "family_key": "anthropics/skills:xlsx",
+        "skills_sh_installs": 206200,
+        "skills_sh_installs_display": "206.2K",
+        "skills_sh_url": "https://skills.sh/anthropics/skills/xlsx"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "tt-a1i/archify:archify",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "tt-a1i/archify",
+        "skill_name": "archify",
+        "family_key": "tt-a1i/archify:archify",
+        "skills_sh_installs": 196600,
+        "skills_sh_installs_display": "196.6K",
+        "skills_sh_url": "https://skills.sh/tt-a1i/archify/archify"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "wshobson/agents:data-storytelling",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "wshobson/agents",
+        "skill_name": "data-storytelling",
+        "family_key": "wshobson/agents:data-storytelling",
+        "skills_sh_installs": 18300,
+        "skills_sh_installs_display": "18.3K",
+        "skills_sh_url": "https://skills.sh/wshobson/agents/data-storytelling"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "trailofbits/skills:secure-workflow-guide",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "trailofbits/skills",
+        "skill_name": "secure-workflow-guide",
+        "family_key": "trailofbits/skills:secure-workflow-guide",
+        "skills_sh_installs": 8300,
+        "skills_sh_installs_display": "8.3K",
+        "skills_sh_url": "https://skills.sh/trailofbits/skills/secure-workflow-guide"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "mengto/skills:scroll-world-storytelling",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "mengto/skills",
+        "skill_name": "scroll-world-storytelling",
+        "family_key": "mengto/skills:scroll-world-storytelling",
+        "skills_sh_installs": 2400,
+        "skills_sh_installs_display": "2.4K",
+        "skills_sh_url": "https://skills.sh/mengto/skills/scroll-world-storytelling"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "jimliu/open-artifact:claude-dashboard",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "jimliu/open-artifact",
+        "skill_name": "claude-dashboard",
+        "family_key": "jimliu/open-artifact:claude-dashboard",
+        "skills_sh_installs": 1100,
+        "skills_sh_installs_display": "1.1K",
+        "skills_sh_url": "https://skills.sh/jimliu/open-artifact/claude-dashboard"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "davila7/claude-code-templates:xlsx",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "davila7/claude-code-templates",
+        "skill_name": "xlsx",
+        "family_key": "davila7/claude-code-templates:xlsx",
+        "skills_sh_installs": 955,
+        "skills_sh_installs_display": "955",
+        "skills_sh_url": "https://skills.sh/davila7/claude-code-templates/xlsx"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "guia-matthieu/clawfu-skills:report-generator",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "guia-matthieu/clawfu-skills",
+        "skill_name": "report-generator",
+        "family_key": "guia-matthieu/clawfu-skills:report-generator",
+        "skills_sh_installs": 637,
+        "skills_sh_installs_display": "637",
+        "skills_sh_url": "https://skills.sh/guia-matthieu/clawfu-skills/report-generator"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "daymade/claude-code-skills:pdf-to-html",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "daymade/claude-code-skills",
+        "skill_name": "pdf-to-html",
+        "family_key": "daymade/claude-code-skills:pdf-to-html",
+        "skills_sh_installs": 540,
+        "skills_sh_installs_display": "540",
+        "skills_sh_url": "https://skills.sh/daymade/claude-code-skills/pdf-to-html"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "101-skills/superpowers:data-visualization",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "101-skills/superpowers",
+        "skill_name": "data-visualization",
+        "family_key": "101-skills/superpowers:data-visualization",
+        "skills_sh_installs": 303,
+        "skills_sh_installs_display": "303",
+        "skills_sh_url": "https://skills.sh/101-skills/superpowers/data-visualization"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "lyndonkl/claude:visual-storytelling-design",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "lyndonkl/claude",
+        "skill_name": "visual-storytelling-design",
+        "family_key": "lyndonkl/claude:visual-storytelling-design",
+        "skills_sh_installs": 242,
+        "skills_sh_installs_display": "242",
+        "skills_sh_url": "https://skills.sh/lyndonkl/claude/visual-storytelling-design"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "wkentaro/agent-skills:to-html",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "wkentaro/agent-skills",
+        "skill_name": "to-html",
+        "family_key": "wkentaro/agent-skills:to-html",
+        "skills_sh_installs": 136,
+        "skills_sh_installs_display": "136",
+        "skills_sh_url": "https://skills.sh/wkentaro/agent-skills/to-html"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "sammcj/agentic-coding:storytelling-with-data",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "sammcj/agentic-coding",
+        "skill_name": "storytelling-with-data",
+        "family_key": "sammcj/agentic-coding:storytelling-with-data",
+        "skills_sh_installs": 127,
+        "skills_sh_installs_display": "127",
+        "skills_sh_url": "https://skills.sh/sammcj/agentic-coding/storytelling-with-data"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "magentosh/superpowers:data-visualization",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "magentosh/superpowers",
+        "skill_name": "data-visualization",
+        "family_key": "magentosh/superpowers:data-visualization",
+        "skills_sh_installs": 82,
+        "skills_sh_installs_display": "82",
+        "skills_sh_url": "https://skills.sh/magentosh/superpowers/data-visualization"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "promptadvisers/claude-code-polished-documents-skills:document-polisher",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "promptadvisers/claude-code-polished-documents-skills",
+        "skill_name": "document-polisher",
+        "family_key": "promptadvisers/claude-code-polished-documents-skills:document-polisher",
+        "skills_sh_installs": 70,
+        "skills_sh_installs_display": "70",
+        "skills_sh_url": "https://skills.sh/promptadvisers/claude-code-polished-documents-skills/document-polisher"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "lyndonkl/claude:household-finance-dashboard-builder",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "lyndonkl/claude",
+        "skill_name": "household-finance-dashboard-builder",
+        "family_key": "lyndonkl/claude:household-finance-dashboard-builder",
+        "skills_sh_installs": 67,
+        "skills_sh_installs_display": "67",
+        "skills_sh_url": "https://skills.sh/lyndonkl/claude/household-finance-dashboard-builder"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "skills-shell/superpowers:data-visualization",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "skills-shell/superpowers",
+        "skill_name": "data-visualization",
+        "family_key": "skills-shell/superpowers:data-visualization",
+        "skills_sh_installs": 60,
+        "skills_sh_installs_display": "60",
+        "skills_sh_url": "https://skills.sh/skills-shell/superpowers/data-visualization"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "qu-skills/superpowers:data-visualization",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "qu-skills/superpowers",
+        "skill_name": "data-visualization",
+        "family_key": "qu-skills/superpowers:data-visualization",
+        "skills_sh_installs": 57,
+        "skills_sh_installs_display": "57",
+        "skills_sh_url": "https://skills.sh/qu-skills/superpowers/data-visualization"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "rlaope/oh-my-hermes:omh-image-cards",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "meeting notes visual report",
+        "owner_repo": "rlaope/oh-my-hermes",
+        "skill_name": "omh-image-cards",
+        "family_key": "rlaope/oh-my-hermes:omh-image-cards",
+        "skills_sh_installs": 35,
+        "skills_sh_installs_display": "35",
+        "skills_sh_url": "https://skills.sh/rlaope/oh-my-hermes/omh-image-cards"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "rmyndharis/antigravity-skills:data-storytelling",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "rmyndharis/antigravity-skills",
+        "skill_name": "data-storytelling",
+        "family_key": "rmyndharis/antigravity-skills:data-storytelling",
+        "skills_sh_installs": 35,
+        "skills_sh_installs_display": "35",
+        "skills_sh_url": "https://skills.sh/rmyndharis/antigravity-skills/data-storytelling"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "yuanyuanma03/academic-research-skills:nature-paper2ppt",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "meeting notes visual report",
+        "owner_repo": "yuanyuanma03/academic-research-skills",
+        "skill_name": "nature-paper2ppt",
+        "family_key": "yuanyuanma03/academic-research-skills:nature-paper2ppt",
+        "skills_sh_installs": 25,
+        "skills_sh_installs_display": "25",
+        "skills_sh_url": "https://skills.sh/yuanyuanma03/academic-research-skills/nature-paper2ppt"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "sleeplessv/relentless-data-skills:visual-report",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "sleeplessv/relentless-data-skills",
+        "skill_name": "visual-report",
+        "family_key": "sleeplessv/relentless-data-skills:visual-report",
+        "skills_sh_installs": 22,
+        "skills_sh_installs_display": "22",
+        "skills_sh_url": "https://skills.sh/sleeplessv/relentless-data-skills/visual-report"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "archlizheng/presentation-report-preflight:presentation-report-preflight",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "archlizheng/presentation-report-preflight",
+        "skill_name": "presentation-report-preflight",
+        "family_key": "archlizheng/presentation-report-preflight:presentation-report-preflight",
+        "skills_sh_installs": 20,
+        "skills_sh_installs_display": "20",
+        "skills_sh_url": "https://skills.sh/archlizheng/presentation-report-preflight/presentation-report-preflight"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "sylvial928/interactive-slides:interactive-slides",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "sylvial928/interactive-slides",
+        "skill_name": "interactive-slides",
+        "family_key": "sylvial928/interactive-slides:interactive-slides",
+        "skills_sh_installs": 20,
+        "skills_sh_installs_display": "20",
+        "skills_sh_url": "https://skills.sh/sylvial928/interactive-slides/interactive-slides"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "remybroun/infographic:infographic",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "remybroun/infographic",
+        "skill_name": "infographic",
+        "family_key": "remybroun/infographic:infographic",
+        "skills_sh_installs": 19,
+        "skills_sh_installs_display": "19",
+        "skills_sh_url": "https://skills.sh/remybroun/infographic/infographic"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "softwareinfocus/threejs-skills:scroll-world-storytelling",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "softwareinfocus/threejs-skills",
+        "skill_name": "scroll-world-storytelling",
+        "family_key": "softwareinfocus/threejs-skills:scroll-world-storytelling",
+        "skills_sh_installs": 19,
+        "skills_sh_installs_display": "19",
+        "skills_sh_url": "https://skills.sh/softwareinfocus/threejs-skills/scroll-world-storytelling"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "buyoung/skills:document-writing",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "meeting notes visual report",
+        "owner_repo": "buyoung/skills",
+        "skill_name": "document-writing",
+        "family_key": "buyoung/skills:document-writing",
+        "skills_sh_installs": 17,
+        "skills_sh_installs_display": "17",
+        "skills_sh_url": "https://skills.sh/buyoung/skills/document-writing"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "dtyq/magic:analyzing-data-html-report",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "dtyq/magic",
+        "skill_name": "analyzing-data-html-report",
+        "family_key": "dtyq/magic:analyzing-data-html-report",
+        "skills_sh_installs": 16,
+        "skills_sh_installs_display": "16",
+        "skills_sh_url": "https://skills.sh/dtyq/magic/analyzing-data-html-report"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "harshsinghmp/muse-skills:designscope",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "harshsinghmp/muse-skills",
+        "skill_name": "designscope",
+        "family_key": "harshsinghmp/muse-skills:designscope",
+        "skills_sh_installs": 16,
+        "skills_sh_installs_display": "16",
+        "skills_sh_url": "https://skills.sh/harshsinghmp/muse-skills/designscope"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "wghust/stark-skills:insight-pdf",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "wghust/stark-skills",
+        "skill_name": "insight-pdf",
+        "family_key": "wghust/stark-skills:insight-pdf",
+        "skills_sh_installs": 16,
+        "skills_sh_installs_display": "16",
+        "skills_sh_url": "https://skills.sh/wghust/stark-skills/insight-pdf"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "adeonir/agent-skills:research",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "adeonir/agent-skills",
+        "skill_name": "research",
+        "family_key": "adeonir/agent-skills:research",
+        "skills_sh_installs": 15,
+        "skills_sh_installs_display": "15",
+        "skills_sh_url": "https://skills.sh/adeonir/agent-skills/research"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "quzhi-ai/logo2docs:quzhi-ai-brand-office-suite",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "quzhi-ai/logo2docs",
+        "skill_name": "quzhi-ai-brand-office-suite",
+        "family_key": "quzhi-ai/logo2docs:quzhi-ai-brand-office-suite",
+        "skills_sh_installs": 15,
+        "skills_sh_installs_display": "15",
+        "skills_sh_url": "https://skills.sh/quzhi-ai/logo2docs/quzhi-ai-brand-office-suite"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "inference-sh/skills:ai-video-generation",
+      "queries": [
+        "visual HTML report generator"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "visual HTML report generator",
+        "owner_repo": "inference-sh/skills",
+        "skill_name": "ai-video-generation",
+        "family_key": "inference-sh/skills:ai-video-generation",
+        "skills_sh_installs": 14,
+        "skills_sh_installs_display": "14",
+        "skills_sh_url": "https://skills.sh/inference-sh/skills/ai-video-generation"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "joemccann/radon:html-report",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "joemccann/radon",
+        "skill_name": "html-report",
+        "family_key": "joemccann/radon:html-report",
+        "skills_sh_installs": 12,
+        "skills_sh_installs_display": "12",
+        "skills_sh_url": "https://skills.sh/joemccann/radon/html-report"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "aalvaaro/skills:presentation",
+      "queries": [
+        "document to visual report",
+        "visual HTML report generator"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "visual HTML report generator",
+        "owner_repo": "aalvaaro/skills",
+        "skill_name": "presentation",
+        "family_key": "aalvaaro/skills:presentation",
+        "skills_sh_installs": 10,
+        "skills_sh_installs_display": "10",
+        "skills_sh_url": "https://skills.sh/aalvaaro/skills/presentation"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "praveenc/skills:research-report-visuals",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "meeting notes visual report",
+        "owner_repo": "praveenc/skills",
+        "skill_name": "research-report-visuals",
+        "family_key": "praveenc/skills:research-report-visuals",
+        "skills_sh_installs": 10,
+        "skills_sh_installs_display": "10",
+        "skills_sh_url": "https://skills.sh/praveenc/skills/research-report-visuals"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "janus-tiu/pdf-design-skills:pdf-design-skill",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "janus-tiu/pdf-design-skills",
+        "skill_name": "pdf-design-skill",
+        "family_key": "janus-tiu/pdf-design-skills:pdf-design-skill",
+        "skills_sh_installs": 9,
+        "skills_sh_installs_display": "9",
+        "skills_sh_url": "https://skills.sh/janus-tiu/pdf-design-skills/pdf-design-skill"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "kbashardotdev/myagentskills:visual-docs",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "kbashardotdev/myagentskills",
+        "skill_name": "visual-docs",
+        "family_key": "kbashardotdev/myagentskills:visual-docs",
+        "skills_sh_installs": 9,
+        "skills_sh_installs_display": "9",
+        "skills_sh_url": "https://skills.sh/kbashardotdev/myagentskills/visual-docs"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "scalefocus/ai-skills:scale-brand",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "scalefocus/ai-skills",
+        "skill_name": "scale-brand",
+        "family_key": "scalefocus/ai-skills:scale-brand",
+        "skills_sh_installs": 9,
+        "skills_sh_installs_display": "9",
+        "skills_sh_url": "https://skills.sh/scalefocus/ai-skills/scale-brand"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "blue-1ms/grounded-ui:grounded-ui",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "blue-1ms/grounded-ui",
+        "skill_name": "grounded-ui",
+        "family_key": "blue-1ms/grounded-ui:grounded-ui",
+        "skills_sh_installs": 8,
+        "skills_sh_installs_display": "8",
+        "skills_sh_url": "https://skills.sh/blue-1ms/grounded-ui/grounded-ui"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "thedanielmay/visual-review-skill:visual-review",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "thedanielmay/visual-review-skill",
+        "skill_name": "visual-review",
+        "family_key": "thedanielmay/visual-review-skill:visual-review",
+        "skills_sh_installs": 8,
+        "skills_sh_installs_display": "8",
+        "skills_sh_url": "https://skills.sh/thedanielmay/visual-review-skill/visual-review"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "nullswan/pr-screenshots:pr-screenshots",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "nullswan/pr-screenshots",
+        "skill_name": "pr-screenshots",
+        "family_key": "nullswan/pr-screenshots:pr-screenshots",
+        "skills_sh_installs": 7,
+        "skills_sh_installs_display": "7",
+        "skills_sh_url": "https://skills.sh/nullswan/pr-screenshots/pr-screenshots"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "shianglin17/aaron-agent-skills:doc-types",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "shianglin17/aaron-agent-skills",
+        "skill_name": "doc-types",
+        "family_key": "shianglin17/aaron-agent-skills:doc-types",
+        "skills_sh_installs": 7,
+        "skills_sh_installs_display": "7",
+        "skills_sh_url": "https://skills.sh/shianglin17/aaron-agent-skills/doc-types"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "campbellmcgregor/claude-skills-repo:document-creation",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "campbellmcgregor/claude-skills-repo",
+        "skill_name": "document-creation",
+        "family_key": "campbellmcgregor/claude-skills-repo:document-creation",
+        "skills_sh_installs": 6,
+        "skills_sh_installs_display": "6",
+        "skills_sh_url": "https://skills.sh/campbellmcgregor/claude-skills-repo/document-creation"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "jing1312/nature-figure-skill:nature-paper2ppt",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "meeting notes visual report",
+        "owner_repo": "jing1312/nature-figure-skill",
+        "skill_name": "nature-paper2ppt",
+        "family_key": "jing1312/nature-figure-skill:nature-paper2ppt",
+        "skills_sh_installs": 6,
+        "skills_sh_installs_display": "6",
+        "skills_sh_url": "https://skills.sh/jing1312/nature-figure-skill/nature-paper2ppt"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "lawve-ai/awesome-legal-skills:ambiguity-report",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "lawve-ai/awesome-legal-skills",
+        "skill_name": "ambiguity-report",
+        "family_key": "lawve-ai/awesome-legal-skills:ambiguity-report",
+        "skills_sh_installs": 6,
+        "skills_sh_installs_display": "6",
+        "skills_sh_url": "https://skills.sh/lawve-ai/awesome-legal-skills/ambiguity-report"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "aviskaar/open-org:account-intelligence",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "aviskaar/open-org",
+        "skill_name": "account-intelligence",
+        "family_key": "aviskaar/open-org:account-intelligence",
+        "skills_sh_installs": 5,
+        "skills_sh_installs_display": "5",
+        "skills_sh_url": "https://skills.sh/aviskaar/open-org/account-intelligence"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "bobbyyue/reader-seat:reader-seat",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "bobbyyue/reader-seat",
+        "skill_name": "reader-seat",
+        "family_key": "bobbyyue/reader-seat:reader-seat",
+        "skills_sh_installs": 5,
+        "skills_sh_installs_display": "5",
+        "skills_sh_url": "https://skills.sh/bobbyyue/reader-seat/reader-seat"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "cyclomethane/gost-skills:gost",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "cyclomethane/gost-skills",
+        "skill_name": "gost",
+        "family_key": "cyclomethane/gost-skills:gost",
+        "skills_sh_installs": 5,
+        "skills_sh_installs_display": "5",
+        "skills_sh_url": "https://skills.sh/cyclomethane/gost-skills/gost"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "qtchen730/nature-skills:nature-paper2ppt",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "meeting notes visual report",
+        "owner_repo": "qtchen730/nature-skills",
+        "skill_name": "nature-paper2ppt",
+        "family_key": "qtchen730/nature-skills:nature-paper2ppt",
+        "skills_sh_installs": 5,
+        "skills_sh_installs_display": "5",
+        "skills_sh_url": "https://skills.sh/qtchen730/nature-skills/nature-paper2ppt"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "heyman333/agent-notion-template-docs:notion-doc",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "meeting notes visual report",
+        "owner_repo": "heyman333/agent-notion-template-docs",
+        "skill_name": "notion-doc",
+        "family_key": "heyman333/agent-notion-template-docs:notion-doc",
+        "skills_sh_installs": 4,
+        "skills_sh_installs_display": "4",
+        "skills_sh_url": "https://skills.sh/heyman333/agent-notion-template-docs/notion-doc"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "jasperpwang/lab-codex-skills:nature-paper2ppt",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "meeting notes visual report",
+        "owner_repo": "jasperpwang/lab-codex-skills",
+        "skill_name": "nature-paper2ppt",
+        "family_key": "jasperpwang/lab-codex-skills:nature-paper2ppt",
+        "skills_sh_installs": 4,
+        "skills_sh_installs_display": "4",
+        "skills_sh_url": "https://skills.sh/jasperpwang/lab-codex-skills/nature-paper2ppt"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "jsirish/silverstripe-skills:visual-regression-upgrade",
+      "queries": [
+        "visual HTML report generator"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "visual HTML report generator",
+        "owner_repo": "jsirish/silverstripe-skills",
+        "skill_name": "visual-regression-upgrade",
+        "family_key": "jsirish/silverstripe-skills:visual-regression-upgrade",
+        "skills_sh_installs": 4,
+        "skills_sh_installs_display": "4",
+        "skills_sh_url": "https://skills.sh/jsirish/silverstripe-skills/visual-regression-upgrade"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "n0an/rich-html-skill:rich-html",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "n0an/rich-html-skill",
+        "skill_name": "rich-html",
+        "family_key": "n0an/rich-html-skill:rich-html",
+        "skills_sh_installs": 4,
+        "skills_sh_installs_display": "4",
+        "skills_sh_url": "https://skills.sh/n0an/rich-html-skill/rich-html"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "3635382788-droid/polished-ppt-skill:polished-ppt",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "3635382788-droid/polished-ppt-skill",
+        "skill_name": "polished-ppt",
+        "family_key": "3635382788-droid/polished-ppt-skill:polished-ppt",
+        "skills_sh_installs": 3,
+        "skills_sh_installs_display": "3",
+        "skills_sh_url": "https://skills.sh/3635382788-droid/polished-ppt-skill/polished-ppt"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "avinava/document-design-system:presentation-design",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "avinava/document-design-system",
+        "skill_name": "presentation-design",
+        "family_key": "avinava/document-design-system:presentation-design",
+        "skills_sh_installs": 3,
+        "skills_sh_installs_display": "3",
+        "skills_sh_url": "https://skills.sh/avinava/document-design-system/presentation-design"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "dr-growth/claude-code-growth-skills:creating-marketing-collateral",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "dr-growth/claude-code-growth-skills",
+        "skill_name": "creating-marketing-collateral",
+        "family_key": "dr-growth/claude-code-growth-skills:creating-marketing-collateral",
+        "skills_sh_installs": 3,
+        "skills_sh_installs_display": "3",
+        "skills_sh_url": "https://skills.sh/dr-growth/claude-code-growth-skills/creating-marketing-collateral"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "hamzafarooq/claude-code-starter:beautiful-html",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "hamzafarooq/claude-code-starter",
+        "skill_name": "beautiful-html",
+        "family_key": "hamzafarooq/claude-code-starter:beautiful-html",
+        "skills_sh_installs": 3,
+        "skills_sh_installs_display": "3",
+        "skills_sh_url": "https://skills.sh/hamzafarooq/claude-code-starter/beautiful-html"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "sebfranklin/franklin-skills:document-creation",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "sebfranklin/franklin-skills",
+        "skill_name": "document-creation",
+        "family_key": "sebfranklin/franklin-skills:document-creation",
+        "skills_sh_installs": 3,
+        "skills_sh_installs_display": "3",
+        "skills_sh_url": "https://skills.sh/sebfranklin/franklin-skills/document-creation"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "thislzm/skill:remote-sensing-nature-paper2ppt",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "meeting notes visual report",
+        "owner_repo": "thislzm/skill",
+        "skill_name": "remote-sensing-nature-paper2ppt",
+        "family_key": "thislzm/skill:remote-sensing-nature-paper2ppt",
+        "skills_sh_installs": 3,
+        "skills_sh_installs_display": "3",
+        "skills_sh_url": "https://skills.sh/thislzm/skill/remote-sensing-nature-paper2ppt"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "tickloopai/tickloop-plugins:doc",
+      "queries": [
+        "document to visual report",
+        "meeting notes visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "tickloopai/tickloop-plugins",
+        "skill_name": "doc",
+        "family_key": "tickloopai/tickloop-plugins:doc",
+        "skills_sh_installs": 3,
+        "skills_sh_installs_display": "3",
+        "skills_sh_url": "https://skills.sh/tickloopai/tickloop-plugins/doc"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "bookforge-ai/bookforge-skills:data-visualization-selector",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "bookforge-ai/bookforge-skills",
+        "skill_name": "data-visualization-selector",
+        "family_key": "bookforge-ai/bookforge-skills:data-visualization-selector",
+        "skills_sh_installs": 2,
+        "skills_sh_installs_display": "2",
+        "skills_sh_url": "https://skills.sh/bookforge-ai/bookforge-skills/data-visualization-selector"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "carlosalminaque/cold-email-agent-skills:visual-plan-and-recap",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "carlosalminaque/cold-email-agent-skills",
+        "skill_name": "visual-plan-and-recap",
+        "family_key": "carlosalminaque/cold-email-agent-skills:visual-plan-and-recap",
+        "skills_sh_installs": 2,
+        "skills_sh_installs_display": "2",
+        "skills_sh_url": "https://skills.sh/carlosalminaque/cold-email-agent-skills/visual-plan-and-recap"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "lrypcy/p-ai:chain-analysis",
+      "queries": [
+        "visual HTML report generator"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "visual HTML report generator",
+        "owner_repo": "lrypcy/p-ai",
+        "skill_name": "chain-analysis",
+        "family_key": "lrypcy/p-ai:chain-analysis",
+        "skills_sh_installs": 2,
+        "skills_sh_installs_display": "2",
+        "skills_sh_url": "https://skills.sh/lrypcy/p-ai/chain-analysis"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "michellelandon/claude-code-polished-documents-skills:document-polisher",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "michellelandon/claude-code-polished-documents-skills",
+        "skill_name": "document-polisher",
+        "family_key": "michellelandon/claude-code-polished-documents-skills:document-polisher",
+        "skills_sh_installs": 2,
+        "skills_sh_installs_display": "2",
+        "skills_sh_url": "https://skills.sh/michellelandon/claude-code-polished-documents-skills/document-polisher"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "nmoutschen/better-ai:write-better",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "nmoutschen/better-ai",
+        "skill_name": "write-better",
+        "family_key": "nmoutschen/better-ai:write-better",
+        "skills_sh_installs": 2,
+        "skills_sh_installs_display": "2",
+        "skills_sh_url": "https://skills.sh/nmoutschen/better-ai/write-better"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "paolacampossilva/claude-skills:colorful-summary-pdf",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "paolacampossilva/claude-skills",
+        "skill_name": "colorful-summary-pdf",
+        "family_key": "paolacampossilva/claude-skills:colorful-summary-pdf",
+        "skills_sh_installs": 2,
+        "skills_sh_installs_display": "2",
+        "skills_sh_url": "https://skills.sh/paolacampossilva/claude-skills/colorful-summary-pdf"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "putttim/skills:design-system-report",
+      "queries": [
+        "document to visual report",
+        "visual HTML report generator"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "visual HTML report generator",
+        "owner_repo": "putttim/skills",
+        "skill_name": "design-system-report",
+        "family_key": "putttim/skills:design-system-report",
+        "skills_sh_installs": 2,
+        "skills_sh_installs_display": "2",
+        "skills_sh_url": "https://skills.sh/putttim/skills/design-system-report"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "ryndearu/html-first-artifacts:html-first-artifacts",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "ryndearu/html-first-artifacts",
+        "skill_name": "html-first-artifacts",
+        "family_key": "ryndearu/html-first-artifacts:html-first-artifacts",
+        "skills_sh_installs": 2,
+        "skills_sh_installs_display": "2",
+        "skills_sh_url": "https://skills.sh/ryndearu/html-first-artifacts/html-first-artifacts"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "tfwuuu/nature-skills:nature-paper2ppt",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "meeting notes visual report",
+        "owner_repo": "tfwuuu/nature-skills",
+        "skill_name": "nature-paper2ppt",
+        "family_key": "tfwuuu/nature-skills:nature-paper2ppt",
+        "skills_sh_installs": 2,
+        "skills_sh_installs_display": "2",
+        "skills_sh_url": "https://skills.sh/tfwuuu/nature-skills/nature-paper2ppt"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "webleon/interactive-slides-openclaw-skill:interactive-slides",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "data storytelling HTML report",
+        "owner_repo": "webleon/interactive-slides-openclaw-skill",
+        "skill_name": "interactive-slides",
+        "family_key": "webleon/interactive-slides-openclaw-skill:interactive-slides",
+        "skills_sh_installs": 2,
+        "skills_sh_installs_display": "2",
+        "skills_sh_url": "https://skills.sh/webleon/interactive-slides-openclaw-skill/interactive-slides"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "work-in-problem/f2o:producing-deliverables",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": {
+        "source": "skills.sh",
+        "query": "document to visual report",
+        "owner_repo": "work-in-problem/f2o",
+        "skill_name": "producing-deliverables",
+        "family_key": "work-in-problem/f2o:producing-deliverables",
+        "skills_sh_installs": 2,
+        "skills_sh_installs_display": "2",
+        "skills_sh_url": "https://skills.sh/work-in-problem/f2o/producing-deliverables"
+      },
+      "skillsmp": null,
+      "catalogs": [
+        "skills.sh"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "openclaw/openclaw:canvas",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "canvas",
+        "author": "openclaw",
+        "description": "Present hosted widget documents on a connected macOS panel and control panel visibility or navigation.",
+        "content_language": "en",
+        "github_url": "https://github.com/openclaw/openclaw/tree/main/extensions/canvas/skills/canvas",
+        "skillsmp_url": "https://skillsmp.com/creators/openclaw/openclaw/extensions-canvas-skills-canvas",
+        "repo_stars": 395109,
+        "catalog_updated_at": "2026-08-19T15:21:07+00:00",
+        "source_key": "openclaw/openclaw:extensions/canvas/skills/canvas",
+        "family_key": "openclaw/openclaw:canvas",
+        "aliases": [],
+        "query": "document to visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "openclaw/openclaw:claw-score",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "claw-score",
+        "author": "openclaw",
+        "description": "Audit or refresh OpenClaw maturity scorecard docs from root taxonomy, maturity scores, and QA evidence artifacts without using maintainer discrawl data or committed inventory reports.",
+        "content_language": "en",
+        "github_url": "https://github.com/openclaw/openclaw/tree/main/.agents/skills/claw-score",
+        "skillsmp_url": "https://skillsmp.com/creators/openclaw/openclaw/agents-skills-claw-score",
+        "repo_stars": 395109,
+        "catalog_updated_at": "2026-08-19T18:30:43+00:00",
+        "source_key": "openclaw/openclaw:.agents/skills/claw-score",
+        "family_key": "openclaw/openclaw:claw-score",
+        "aliases": [],
+        "query": "data storytelling HTML report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "openclaw/openclaw:feishu-doc",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "feishu-doc",
+        "author": "openclaw",
+        "description": "Feishu document read/write workflows. Activate when the user mentions Feishu docs, cloud docs, or docx links.",
+        "content_language": "en",
+        "github_url": "https://github.com/openclaw/openclaw/tree/main/extensions/feishu/skills/feishu-doc",
+        "skillsmp_url": "https://skillsmp.com/creators/openclaw/openclaw/extensions-feishu-skills-feishu-doc",
+        "repo_stars": 395109,
+        "catalog_updated_at": "2026-08-04T00:31:00+00:00",
+        "source_key": "openclaw/openclaw:extensions/feishu/skills/feishu-doc",
+        "family_key": "openclaw/openclaw:feishu-doc",
+        "aliases": [],
+        "query": "document to visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "openclaw/openclaw:feishu-drive",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "feishu-drive",
+        "author": "openclaw",
+        "description": "Feishu cloud-storage and comment workflows. Activate when the user mentions cloud space, folders, Drive files, or document comments.",
+        "content_language": "en",
+        "github_url": "https://github.com/openclaw/openclaw/tree/main/extensions/feishu/skills/feishu-drive",
+        "skillsmp_url": "https://skillsmp.com/creators/openclaw/openclaw/extensions-feishu-skills-feishu-drive",
+        "repo_stars": 395109,
+        "catalog_updated_at": "2026-08-04T00:31:00+00:00",
+        "source_key": "openclaw/openclaw:extensions/feishu/skills/feishu-drive",
+        "family_key": "openclaw/openclaw:feishu-drive",
+        "aliases": [],
+        "query": "document to visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "openclaw/openclaw:notion",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "notion",
+        "author": "openclaw",
+        "description": "Notion CLI/API for pages, Markdown content, data sources, files, comments, search, Workers, and raw API calls.",
+        "content_language": "en",
+        "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/notion",
+        "skillsmp_url": "https://skillsmp.com/creators/openclaw/openclaw/skills-notion",
+        "repo_stars": 395109,
+        "catalog_updated_at": "2026-05-17T10:50:27+00:00",
+        "source_key": "openclaw/openclaw:skills/notion",
+        "family_key": "openclaw/openclaw:notion",
+        "aliases": [],
+        "query": "data storytelling HTML report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "vinta/awesome-python:audit-the-list",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "audit-the-list",
+        "author": "vinta",
+        "description": "Audit README.md sections against the shortlist rules — re-verify every entry's verdict with live data, promote or demote challengers, restructure oversized use cases, prune, and evaluate proposed additions. Fire when the maintainer asks to audit, sweep, prune, re-check, or maintain sections, or asks whether an entry (or a proposed one) deserves its slot.",
+        "content_language": "en",
+        "github_url": "https://github.com/vinta/awesome-python/tree/master/.claude/skills/audit-the-list",
+        "skillsmp_url": "https://skillsmp.com/creators/vinta/awesome-python/claude-skills-audit-the-list",
+        "repo_stars": 336924,
+        "catalog_updated_at": "2026-11-16T00:00:11+00:00",
+        "source_key": "vinta/awesome-python:.claude/skills/audit-the-list",
+        "family_key": "vinta/awesome-python:audit-the-list",
+        "aliases": [],
+        "query": "data storytelling HTML report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "mattpocock/skills:handoff",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "handoff",
+        "author": "mattpocock",
+        "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+        "content_language": "en",
+        "github_url": "https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff",
+        "skillsmp_url": "https://skillsmp.com/creators/mattpocock/skills/skills-productivity-handoff",
+        "repo_stars": 332125,
+        "catalog_updated_at": "2026-10-06T12:49:26+00:00",
+        "source_key": "mattpocock/skills:skills/productivity/handoff",
+        "family_key": "mattpocock/skills:handoff",
+        "aliases": [],
+        "query": "document to visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "mattpocock/skills:improve-codebase-architecture",
+      "queries": [
+        "visual HTML report generator"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "improve-codebase-architecture",
+        "author": "mattpocock",
+        "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+        "content_language": "en",
+        "github_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/improve-codebase-architecture",
+        "skillsmp_url": "https://skillsmp.com/creators/mattpocock/skills/skills-engineering-improve-codebase-architecture",
+        "repo_stars": 332125,
+        "catalog_updated_at": "2026-10-29T10:24:04+00:00",
+        "source_key": "mattpocock/skills:skills/engineering/improve-codebase-architecture",
+        "family_key": "mattpocock/skills:improve-codebase-architecture",
+        "aliases": [],
+        "query": "visual HTML report generator"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "mattpocock/skills:migrate-to-shoehorn",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "migrate-to-shoehorn",
+        "author": "mattpocock",
+        "description": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
+        "content_language": "en",
+        "github_url": "https://github.com/mattpocock/skills/tree/main/skills/misc/migrate-to-shoehorn",
+        "skillsmp_url": "https://skillsmp.com/creators/mattpocock/skills/skills-misc-migrate-to-shoehorn",
+        "repo_stars": 332125,
+        "catalog_updated_at": "2026-07-13T11:57:18+00:00",
+        "source_key": "mattpocock/skills:skills/misc/migrate-to-shoehorn",
+        "family_key": "mattpocock/skills:migrate-to-shoehorn",
+        "aliases": [],
+        "query": "data storytelling HTML report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "mattpocock/skills:writing-for-agents",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "writing-for-agents",
+        "author": "mattpocock",
+        "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+        "content_language": "en",
+        "github_url": "https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents",
+        "skillsmp_url": "https://skillsmp.com/creators/mattpocock/skills/skills-productivity-writing-for-agents",
+        "repo_stars": 332125,
+        "catalog_updated_at": "2026-08-19T10:03:37+00:00",
+        "source_key": "mattpocock/skills:skills/productivity/writing-for-agents",
+        "family_key": "mattpocock/skills:writing-for-agents",
+        "aliases": [],
+        "query": "document to visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:benchmark-methodology",
+      "queries": [
+        "visual HTML report generator"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "benchmark-methodology",
+        "author": "affaan-m",
+        "description": "Score a scoped competitor set into comparable profile cards: nine weighted dimensions (positioning, voice, visual craft, offer packaging, evidence, enterprise-readiness, thought leadership, pricing, client tension) with 1-5 evidence-anchored rubrics and a tension 2x2 plot. Use when benchmarking or scoring competitors, building a competitive comparison matrix, or grading rival positioning before assembling the report; runs after competitive-platform-analysis and before competitive-report-structure.",
+        "content_language": "en",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/skills/benchmark-methodology",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/skills-benchmark-methodology",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-09-27T20:46:07+00:00",
+        "source_key": "affaan-m/ecc:skills/benchmark-methodology",
+        "family_key": "affaan-m/ecc:benchmark-methodology",
+        "aliases": [
+          {
+            "language": "en",
+            "github_url": "https://github.com/affaan-m/ECC/tree/main/.agents/skills/benchmark-methodology"
+          }
+        ],
+        "query": "visual HTML report generator"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:browser-qa",
+      "queries": [
+        "visual HTML report generator"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "browser-qa",
+        "author": "affaan-m",
+        "description": "Run automated post-deploy UI verification with a browser automation MCP (claude-in-chrome, Playwright, or Puppeteer): console-error and Core Web Vitals smoke checks, form and auth-flow interaction tests, screenshot visual regression across three breakpoints, and axe-core accessibility audits ending in a SHIP / DO-NOT-SHIP verdict. Use when testing a deployed feature on staging or preview, before shipping frontend changes, reviewing a frontend PR, or checking responsive layout and accessibility.",
+        "content_language": "en",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/skills/browser-qa",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/skills-browser-qa",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-11-17T02:11:01+00:00",
+        "source_key": "affaan-m/ecc:skills/browser-qa",
+        "family_key": "affaan-m/ecc:browser-qa",
+        "aliases": [
+          {
+            "language": "zh",
+            "github_url": "https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/browser-qa"
+          }
+        ],
+        "query": "visual HTML report generator"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:data-scraper-agent",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "data-scraper-agent",
+        "author": "affaan-m",
+        "description": "Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sports, anything. Runs on a schedule, enriches data with a free LLM (Gemini Flash), stores results in Notion/Sheets/Supabase, and learns from user feedback. Runs 100% free on GitHub Actions. Use when the user wants to monitor, collect, or track any public data automatically.",
+        "content_language": "en",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/skills/data-scraper-agent",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/skills-data-scraper-agent",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-11-01T20:34:44+00:00",
+        "source_key": "affaan-m/ecc:skills/data-scraper-agent",
+        "family_key": "affaan-m/ecc:data-scraper-agent",
+        "aliases": [
+          {
+            "language": "zh",
+            "github_url": "https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/data-scraper-agent"
+          },
+          {
+            "language": "zh",
+            "github_url": "https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/data-scraper-agent"
+          },
+          {
+            "language": "ja",
+            "github_url": "https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/data-scraper-agent"
+          }
+        ],
+        "query": "data storytelling HTML report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:data-throughput-accelerator",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "data-throughput-accelerator",
+        "author": "affaan-m",
+        "description": "Diagnose and accelerate large data movement — ingestion, backfill, export, ETL, warehouse loading, manifest catch-up, and table synchronization — by isolating the true bottleneck, benchmarking variants, and codifying the fastest path with a hard accounting block proving rows and timestamps cohere. Use when a pipeline or backfill is too slow and must get faster without losing data correctness.",
+        "content_language": "en",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/pi/core/skills/data-throughput-accelerator",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-data-throughput-accelerator",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-09-30T01:24:05+00:00",
+        "source_key": "affaan-m/ecc:pi/core/skills/data-throughput-accelerator",
+        "family_key": "affaan-m/ecc:data-throughput-accelerator",
+        "aliases": [],
+        "query": "data storytelling HTML report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:design-system",
+      "queries": [
+        "visual HTML report generator"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "design-system",
+        "author": "affaan-m",
+        "description": "Generate a design system from an existing codebase or audit one for visual consistency: extract tokens (colors, typography, spacing, shadows) into design-tokens.json and CSS custom properties with DESIGN.md rationale and an interactive HTML preview, score the UI across 10 dimensions, and flag AI-slop patterns. Use when starting a design system, auditing visual consistency before a redesign, or reviewing a PR that touches styling.",
+        "content_language": "en",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/pi/core/skills/design-system",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-design-system",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-09-30T01:24:05+00:00",
+        "source_key": "affaan-m/ecc:pi/core/skills/design-system",
+        "family_key": "affaan-m/ecc:design-system",
+        "aliases": [],
+        "query": "visual HTML report generator"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:frontend-design-direction",
+      "queries": [
+        "visual HTML report generator"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "frontend-design-direction",
+        "author": "affaan-m",
+        "description": "Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashboards, applications, components, landing pages, visual tools, or any web UI that needs stronger product-specific design judgment.",
+        "content_language": "en",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/skills/frontend-design-direction",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/skills-frontend-design-direction",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-10-03T19:55:36+00:00",
+        "source_key": "affaan-m/ecc:skills/frontend-design-direction",
+        "family_key": "affaan-m/ecc:frontend-design-direction",
+        "aliases": [],
+        "query": "visual HTML report generator"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:frontend-slides",
+      "queries": [
+        "visual HTML report generator"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "frontend-slides",
+        "author": "affaan-m",
+        "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.",
+        "content_language": "en",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/skills/frontend-slides",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/skills-frontend-slides",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-11-16T18:38:09+00:00",
+        "source_key": "affaan-m/ecc:skills/frontend-slides",
+        "family_key": "affaan-m/ecc:frontend-slides",
+        "aliases": [
+          {
+            "language": "en",
+            "github_url": "https://github.com/affaan-m/ECC/tree/main/.cursor/skills/frontend-slides"
+          },
+          {
+            "language": "en",
+            "github_url": "https://github.com/affaan-m/ECC/tree/main/.cursor/skills/frontend-slides"
+          },
+          {
+            "language": "en",
+            "github_url": "https://github.com/affaan-m/ECC/tree/main/.agents/skills/frontend-slides"
+          }
+        ],
+        "query": "visual HTML report generator"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:google-workspace-ops",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "google-workspace-ops",
+        "author": "affaan-m",
+        "description": "Operate across Google Drive, Docs, Sheets, and Slides as one workflow surface for plans, trackers, decks, and shared documents. Use when the user needs to find, summarize, edit, migrate, or clean up Google Workspace assets without dropping to raw tool calls.",
+        "content_language": "en",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/skills/google-workspace-ops",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/skills-google-workspace-ops",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-06-11T12:12:21+00:00",
+        "source_key": "affaan-m/ecc:skills/google-workspace-ops",
+        "family_key": "affaan-m/ecc:google-workspace-ops",
+        "aliases": [],
+        "query": "document to visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:nutrient-document-processing",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "nutrient-document-processing",
+        "author": "affaan-m",
+        "description": "Nutrient DWS API を使用してドキュメントの処理、変換、OCR、抽出、編集、署名、フォーム入力を行います。PDF、DOCX、XLSX、PPTX、HTML、画像に対応しています。",
+        "content_language": "ja",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/nutrient-document-processing",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-nutrient-document-processing",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-02-25T15:20:42+00:00",
+        "source_key": "affaan-m/ecc:docs/ja-jp/skills/nutrient-document-processing",
+        "family_key": "affaan-m/ecc:nutrient-document-processing",
+        "aliases": [],
+        "query": "document to visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:orch-build-mvp",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "orch-build-mvp",
+        "author": "affaan-m",
+        "description": "Orchestrate bootstrapping a working MVP from a design or spec document — ingest the SDD/PRD, plan thin vertical slices, scaffold the first end-to-end slice, then drive a generator-evaluator build loop with review and gated feat commits. Use when a design or spec document must become a running MVP through planned vertical slices.",
+        "content_language": "en",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/skills/orch-build-mvp",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/skills-orch-build-mvp",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-09-27T20:46:07+00:00",
+        "source_key": "affaan-m/ecc:skills/orch-build-mvp",
+        "family_key": "affaan-m/ecc:orch-build-mvp",
+        "aliases": [],
+        "query": "document to visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:plan-orchestrate",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "plan-orchestrate",
+        "author": "affaan-m",
+        "description": "Read a plan document, decompose it into steps, classify each step, and emit the ready-to-paste ECC slash command for that step, carrying the step identifier and scope in the command's own documented argument form. Generative only — never invokes commands itself and never claims to control what a command runs internally. Steps whose command cannot carry plan scope fail closed instead of being emitted. Use when the user has a multi-step plan and wants the right command for each step without picking it by hand.",
+        "content_language": "en",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/skills/plan-orchestrate",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/skills-plan-orchestrate",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-09-28T17:23:39+00:00",
+        "source_key": "affaan-m/ecc:skills/plan-orchestrate",
+        "family_key": "affaan-m/ecc:plan-orchestrate",
+        "aliases": [],
+        "query": "document to visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:redis-patterns",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "redis-patterns",
+        "author": "affaan-m",
+        "description": "Redis data structure patterns, caching strategies, distributed locks, rate limiting, pub/sub, and connection management for production applications. Use when adding caching, a distributed lock, rate limiting, or pub/sub with Redis, or when key design needs review.",
+        "content_language": "en",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/pi/core/skills/redis-patterns",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-redis-patterns",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-09-30T01:24:05+00:00",
+        "source_key": "affaan-m/ecc:pi/core/skills/redis-patterns",
+        "family_key": "affaan-m/ecc:redis-patterns",
+        "aliases": [],
+        "query": "data storytelling HTML report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:swift-actor-persistence",
+      "queries": [
+        "data storytelling HTML report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "swift-actor-persistence",
+        "author": "affaan-m",
+        "description": "Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races by design.",
+        "content_language": "en",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/.kiro/skills/swift-actor-persistence",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/kiro-skills-swift-actor-persistence",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-06-07T05:26:37+00:00",
+        "source_key": "affaan-m/ecc:.kiro/skills/swift-actor-persistence",
+        "family_key": "affaan-m/ecc:swift-actor-persistence",
+        "aliases": [],
+        "query": "data storytelling HTML report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "affaan-m/ecc:visa-doc-translate",
+      "queries": [
+        "document to visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "visa-doc-translate",
+        "author": "affaan-m",
+        "description": "Translate visa document images (bank deposit, employment, income, and retirement certificates; HEIC, PNG, or JPG) into English via OCR and produce a bilingual PDF pairing the original image with a formatted certified-style translation. Use when a visa application needs a document translated to English, an official certificate OCR'd and translated, or a bilingual translation PDF for immigration paperwork.",
+        "content_language": "en",
+        "github_url": "https://github.com/affaan-m/ECC/tree/main/skills/visa-doc-translate",
+        "skillsmp_url": "https://skillsmp.com/creators/affaan-m/ecc/skills-visa-doc-translate",
+        "repo_stars": 309846,
+        "catalog_updated_at": "2026-09-27T20:46:07+00:00",
+        "source_key": "affaan-m/ecc:skills/visa-doc-translate",
+        "family_key": "affaan-m/ecc:visa-doc-translate",
+        "aliases": [],
+        "query": "document to visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "deepseek-ai/deepseek-harness:feishu",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "feishu",
+        "author": "deepseek-ai",
+        "description": "Feishu (飞书) and Lark through the bundled lark-cli: documents and wiki, Base, sheets, slides, Drive files, messages and group chats, calendar, video meetings and minutes, tasks, approvals, mail, contacts, OKR, attendance, events, and the CLI's app setup and sign-in. Load it before any Feishu or Lark task; it indexes the guides and how to open them.",
+        "content_language": "en",
+        "github_url": "https://github.com/deepseek-ai/deepseek-harness/tree/master/packages/connector/feishu/skills/feishu",
+        "skillsmp_url": "https://skillsmp.com/creators/deepseek-ai/deepseek-harness/packages-connector-feishu-skills-feishu",
+        "repo_stars": 286547,
+        "catalog_updated_at": "2026-11-11T08:55:10+00:00",
+        "source_key": "deepseek-ai/deepseek-harness:packages/connector/feishu/skills/feishu",
+        "family_key": "deepseek-ai/deepseek-harness:feishu",
+        "aliases": [],
+        "query": "meeting notes visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "deepseek-ai/deepseek-harness:tencent-meeting",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "tencent-meeting",
+        "author": "deepseek-ai",
+        "description": "腾讯会议插件：通过 tmeet 使用腾讯会议的会议创建与查询、受邀者管理、录制与转写、智能纪要和元宝纪要、会议报告、会中控制和事件订阅。用户提到腾讯会议、会议号、会议录制或纪要时，先加载本技能，再读取 tmeet-skill 子指南。",
+        "content_language": "zh",
+        "github_url": "https://github.com/deepseek-ai/deepseek-harness/tree/master/packages/connector/tencent-meeting/skills/tencent-meeting",
+        "skillsmp_url": "https://skillsmp.com/creators/deepseek-ai/deepseek-harness/packages-connector-tencent-meeting-skills-tencent-meeting",
+        "repo_stars": 286547,
+        "catalog_updated_at": "2026-11-10T08:51:24+00:00",
+        "source_key": "deepseek-ai/deepseek-harness:packages/connector/tencent-meeting/skills/tencent-meeting",
+        "family_key": "deepseek-ai/deepseek-harness:tencent-meeting",
+        "aliases": [],
+        "query": "meeting notes visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "nousresearch/hermes-agent:google-meet",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "google-meet",
+        "author": "NousResearch",
+        "description": "Join a Google Meet call, transcribe live captions, optionally speak in realtime, and do the followup work afterwards. Use when the user asks the agent to sit in on a meeting, take notes, summarize, respond in-call, or action items from it.",
+        "content_language": "en",
+        "github_url": "https://github.com/NousResearch/hermes-agent/tree/main/plugins/google_meet",
+        "skillsmp_url": "https://skillsmp.com/creators/nousresearch/hermes-agent/plugins-google-meet",
+        "repo_stars": 265921,
+        "catalog_updated_at": "2026-11-14T16:16:29+00:00",
+        "source_key": "nousresearch/hermes-agent:plugins/google_meet",
+        "family_key": "nousresearch/hermes-agent:google-meet",
+        "aliases": [],
+        "query": "meeting notes visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "nousresearch/hermes-agent:meeting-action-items",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "meeting-action-items",
+        "author": "NousResearch",
+        "description": "Turn meeting notes into cited decisions, owners, tickets.",
+        "content_language": "en",
+        "github_url": "https://github.com/NousResearch/hermes-agent/tree/main/skills/productivity/meeting-action-items",
+        "skillsmp_url": "https://skillsmp.com/creators/nousresearch/hermes-agent/skills-productivity-meeting-action-items",
+        "repo_stars": 265921,
+        "catalog_updated_at": "2026-11-03T21:28:32+00:00",
+        "source_key": "nousresearch/hermes-agent:skills/productivity/meeting-action-items",
+        "family_key": "nousresearch/hermes-agent:meeting-action-items",
+        "aliases": [],
+        "query": "meeting notes visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "nousresearch/hermes-agent:teams-meeting-pipeline",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "teams-meeting-pipeline",
+        "author": "NousResearch",
+        "description": "Teams meeting summaries, job replay, Graph subscriptions.",
+        "content_language": "en",
+        "github_url": "https://github.com/NousResearch/hermes-agent/tree/main/skills/productivity/teams-meeting-pipeline",
+        "skillsmp_url": "https://skillsmp.com/creators/nousresearch/hermes-agent/skills-productivity-teams-meeting-pipeline",
+        "repo_stars": 265921,
+        "catalog_updated_at": "2026-08-30T11:53:39+00:00",
+        "source_key": "nousresearch/hermes-agent:skills/productivity/teams-meeting-pipeline",
+        "family_key": "nousresearch/hermes-agent:teams-meeting-pipeline",
+        "aliases": [],
+        "query": "meeting notes visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "addyosmani/agent-skills:frontend-ui-engineering",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "frontend-ui-engineering",
+        "author": "addyosmani",
+        "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and feel production-quality rather than AI-generated.",
+        "content_language": "en",
+        "github_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/frontend-ui-engineering",
+        "skillsmp_url": "https://skillsmp.com/creators/addyosmani/agent-skills/skills-frontend-ui-engineering",
+        "repo_stars": 120182,
+        "catalog_updated_at": "2026-11-21T08:48:59+00:00",
+        "source_key": "addyosmani/agent-skills:skills/frontend-ui-engineering",
+        "family_key": "addyosmani/agent-skills:frontend-ui-engineering",
+        "aliases": [],
+        "query": "meeting notes visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "thedotmack/claude-mem:screenpipe",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "screenpipe",
+        "author": "thedotmack",
+        "description": "Search screen and audio history recorded by Screenpipe and optionally save selected context into claude-mem. Use when the user asks to recall desktop activity, a meeting, or something seen in another app through Screenpipe.",
+        "content_language": "en",
+        "github_url": "https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/screenpipe",
+        "skillsmp_url": "https://skillsmp.com/creators/thedotmack/claude-mem/plugin-skills-screenpipe",
+        "repo_stars": 119544,
+        "catalog_updated_at": "2026-11-12T18:25:03+00:00",
+        "source_key": "thedotmack/claude-mem:plugin/skills/screenpipe",
+        "family_key": "thedotmack/claude-mem:screenpipe",
+        "aliases": [],
+        "query": "meeting notes visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "nexu-io/open-design:kami-deck",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "kami-deck",
+        "author": "nexu-io",
+        "description": "A lab-meeting deck on gut-microbiome links to sleep quality — the design, the results, the caveats, and the next experiment. Built as a decision-grade academic research deck for lab group, PI.",
+        "content_language": "en",
+        "github_url": "https://github.com/nexu-io/open-design/tree/main/design-templates/kami-deck",
+        "skillsmp_url": "https://skillsmp.com/creators/nexu-io/open-design/design-templates-kami-deck",
+        "repo_stars": 109317,
+        "catalog_updated_at": "2026-08-18T07:09:45+00:00",
+        "source_key": "nexu-io/open-design:design-templates/kami-deck",
+        "family_key": "nexu-io/open-design:kami-deck",
+        "aliases": [],
+        "query": "meeting notes visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    },
+    {
+      "family_key": "nexu-io/open-design:meeting-notes",
+      "queries": [
+        "meeting notes visual report"
+      ],
+      "skills_sh": null,
+      "skillsmp": {
+        "source": "skillsmp",
+        "name": "meeting-notes",
+        "author": "nexu-io",
+        "description": "Meeting notes page — title bar with attendees, agenda checklist, decisions\nblock, action items table with owners + dates, and a \"next meeting\" footer.\nUse when the brief mentions \"meeting notes\", \"minutes\", \"1:1 notes\",\n\"all-hands recap\", or \"会议纪要\".",
+        "content_language": "en",
+        "github_url": "https://github.com/nexu-io/open-design/tree/main/design-templates/meeting-notes",
+        "skillsmp_url": "https://skillsmp.com/creators/nexu-io/open-design/design-templates-meeting-notes",
+        "repo_stars": 109317,
+        "catalog_updated_at": "2026-07-27T14:02:48+00:00",
+        "source_key": "nexu-io/open-design:design-templates/meeting-notes",
+        "family_key": "nexu-io/open-design:meeting-notes",
+        "aliases": [
+          {
+            "language": "en",
+            "github_url": "https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/meeting-notes"
+          },
+          {
+            "language": "en",
+            "github_url": "https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/meeting-notes"
+          }
+        ],
+        "query": "meeting notes visual report"
+      },
+      "catalogs": [
+        "skillsmp"
+      ],
+      "requires_source_review": true
+    }
+  ],
+  "missing_evidence": [],
+  "next_steps": [
+    "shortlist by job relevance and role coverage, not combined popularity",
+    "open canonical GitHub source and inspect SKILL.md before adoption",
+    "verify license, maintenance, permissions, security, duplication, and rating evidence",
+    "write keep/adapt/reject/invent synthesis before authoring"
+  ]
+}

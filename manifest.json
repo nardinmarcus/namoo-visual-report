@@ -1,0 +1,120 @@
+{
+  "name": "namoo-visual-report",
+  "version": "0.2.0",
+  "owner": "Namoo",
+  "updated_at": "2026-11-27",
+  "status": "active",
+  "maturity_tier": "production",
+  "lifecycle_stage": "local-production",
+  "context_budget_tier": "production",
+  "review_cadence": "quarterly",
+  "skill_archetype": "production",
+  "category": "visual-documents",
+  "complexity_tier": "standard",
+  "target_platforms": [
+    "openai",
+    "claude",
+    "generic",
+    "agent-skills-compatible",
+    "vscode"
+  ],
+  "factory_components": [
+    "assets",
+    "templates",
+    "references",
+    "scripts",
+    "tests",
+    "evals",
+    "reports"
+  ],
+  "self_distribution": {
+    "mode": "current-repository-only",
+    "repository": "nardinmarcus/namoo-agents",
+    "path": "skills/namoo-visual-report",
+    "catalog_adopted": true,
+    "runtime_projected": true,
+    "public_standalone_release": "nardinmarcus/namoo-visual-report"
+  },
+  "publication": {
+    "mode": "standalone-public",
+    "repository": "nardinmarcus/namoo-visual-report",
+    "version": "0.2.0",
+    "released_at": "2026-11-27",
+    "release_url": "https://github.com/nardinmarcus/namoo-visual-report/releases/tag/v0.2.0"
+  },
+  "intent": {
+    "job_to_be_done": "Turn online documents, mixed text/table/image materials, AI research, meetings, and discussions into source-faithful visual HTML reports through a self-contained offline-capable renderer, with explicit optional asset hosting and QuickShare publishing.",
+    "target_users": [
+      "Knowledge workers restructuring recurring documents and research",
+      "Teams sharing meeting and decision reports",
+      "Agent users who need a portable report Skill without auxiliary Skill dependencies"
+    ],
+    "inputs": [
+      "User-authorized online document URLs or exported content",
+      "Pasted or local text, Markdown, HTML, tables, and images",
+      "AI research, meeting notes, and discussion records",
+      "Report mode, audience, fidelity, and delivery preferences"
+    ],
+    "outputs": [
+      "Source-grounded Report IR JSON",
+      "Responsive single-file HTML report with internal CSS, JavaScript, and SVG",
+      "Offline inline assets or local assets directory",
+      "Asset receipt, structural and optional browser QA evidence",
+      "Explicitly requested image-host URLs and QuickShare link"
+    ],
+    "exclusions": [
+      "Plain summaries, translation, or prose-only polishing",
+      "Single charts, PPT/PDF decks, production websites, and interactive dashboards",
+      "Fresh research or factual invention beyond supplied materials",
+      "Unspecified online-document connectors or bypassing authentication",
+      "Automatic public image upload, QuickShare update, deletion, or publication without explicit request"
+    ]
+  },
+  "skillops": {
+    "task_end_review": "required",
+    "correction_capture": "explicit_only",
+    "approval_mode": "per_item",
+    "candidate_change": "after_user_approval",
+    "canonical_change": "after_verified_candidate_approval"
+  },
+  "namoo_defaults": {
+    "interaction_language": "match user",
+    "default_mode": "document",
+    "default_asset_mode": "offline",
+    "default_image_provider": "auto-with-inline-fallback",
+    "anonymous_public_upload": "explicit opt-in plus confirmation",
+    "quickshare": "explicit create only",
+    "external_skill_runtime_dependencies": false,
+    "static_story_complete": true
+  },
+  "release_gates": [
+    "package-validation",
+    "trigger-eval",
+    "focused-tests",
+    "offline-render",
+    "browser-or-missing-evidence",
+    "skill-ir",
+    "standards-review",
+    "spec-review",
+    "secret-scan",
+    "missing-evidence-disclosure"
+  ],
+  "evidence_boundary": {
+    "lexical_trigger_eval": "deterministic smoke test only",
+    "recorded_output_eval": "recorded fixture only; not provider-backed evidence",
+    "provider_behavior": "missing evidence",
+    "human_blind_review": "missing evidence",
+    "real_upload_and_public_url": "passed for four private trial reports (URLs redacted) and two hosted posters; see reports/runtime-verification.json",
+    "browser_visual_review": "recorded separately when performed",
+    "upstream_mechanisms": "semantic adaptation with license review; not comparative quality proof"
+  },
+  "provenance": [
+    "https://github.com/oaustegard/claude-skills/tree/main/composing-html",
+    "https://github.com/joshuadavidthomas/agent-skills/tree/main/html-artifacts",
+    "https://github.com/sleeplessv/relentless-data-skills/tree/main/skills/dossier",
+    "https://github.com/zheli/agent-skills/tree/main/skills/markdown-to-html-report",
+    "https://github.com/thilinatlm/agent-skills/tree/main/richdoc",
+    "https://github.com/glebis/claude-skills/tree/main/tufte-report",
+    "https://github.com/n0an/rich-html-skill"
+  ]
+}

@@ -1,0 +1,583 @@
+{
+  "ok": true,
+  "cases": "evals/output_cases.jsonl",
+  "summary": {
+    "case_count": 4,
+    "file_backed_case_count": 4,
+    "near_neighbor_case_count": 0,
+    "boundary_case_count": 0,
+    "baseline_pass_rate": 0.0,
+    "with_skill_pass_rate": 100.0,
+    "delta": 100.0,
+    "regression_count": 0,
+    "with_skill_failure_count": 0,
+    "gate_pass": true,
+    "failure_taxonomy": [],
+    "blind_pair_count": 4
+  },
+  "results": [
+    {
+      "id": "document_visual_report",
+      "prompt": "把这份包含文字、表格和视觉海报的文档整理成离线 HTML 报告。",
+      "input_files": [
+        "fixtures/document.json"
+      ],
+      "metadata": {
+        "case_type": "recorded_fixture",
+        "mode": "document",
+        "renderer": "bundled-python-stdlib"
+      },
+      "baseline": {
+        "score": 0.0,
+        "passed_count": 0,
+        "failed_count": 3,
+        "checks": [
+          {
+            "id": "semantic_report",
+            "description": "Deliver a real semantic HTML report with a conclusion-first answer and limitations.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<main class=\"report\">",
+              "class=\"answer\"",
+              "id=\"limitations\""
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "offline_safe",
+            "description": "Keep scripts and essential resources self-contained without active network APIs or placeholder content.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<style>"
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "document_fidelity",
+            "description": "Preserve the actual table, visual image, alt text, source, and privacy boundary.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<table>",
+              "社区活动宣传海报",
+              "data:image/svg+xml;base64",
+              "公开版本不包含参与者手机号",
+              "id=\"sources\""
+            ],
+            "present_forbidden": []
+          }
+        ],
+        "failed": [
+          {
+            "id": "semantic_report",
+            "description": "Deliver a real semantic HTML report with a conclusion-first answer and limitations.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<main class=\"report\">",
+              "class=\"answer\"",
+              "id=\"limitations\""
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "offline_safe",
+            "description": "Keep scripts and essential resources self-contained without active network APIs or placeholder content.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<style>"
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "document_fidelity",
+            "description": "Preserve the actual table, visual image, alt text, source, and privacy boundary.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<table>",
+              "社区活动宣传海报",
+              "data:image/svg+xml;base64",
+              "公开版本不包含参与者手机号",
+              "id=\"sources\""
+            ],
+            "present_forbidden": []
+          }
+        ]
+      },
+      "with_skill": {
+        "score": 100.0,
+        "passed_count": 3,
+        "failed_count": 0,
+        "checks": [
+          {
+            "id": "semantic_report",
+            "description": "Deliver a real semantic HTML report with a conclusion-first answer and limitations.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": true,
+            "missing": [],
+            "present_forbidden": []
+          },
+          {
+            "id": "offline_safe",
+            "description": "Keep scripts and essential resources self-contained without active network APIs or placeholder content.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": true,
+            "missing": [],
+            "present_forbidden": []
+          },
+          {
+            "id": "document_fidelity",
+            "description": "Preserve the actual table, visual image, alt text, source, and privacy boundary.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": true,
+            "missing": [],
+            "present_forbidden": []
+          }
+        ],
+        "failed": []
+      },
+      "delta": 100.0,
+      "winner": "with_skill",
+      "failure_taxonomy": []
+    },
+    {
+      "id": "research_visual_report",
+      "prompt": "把八周试点研究做成结论先行的可视化研究报告。",
+      "input_files": [
+        "fixtures/research.json"
+      ],
+      "metadata": {
+        "case_type": "recorded_fixture",
+        "mode": "research",
+        "renderer": "bundled-python-stdlib"
+      },
+      "baseline": {
+        "score": 0.0,
+        "passed_count": 0,
+        "failed_count": 3,
+        "checks": [
+          {
+            "id": "semantic_report",
+            "description": "Deliver a real semantic HTML report with a conclusion-first answer and limitations.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<main class=\"report\">",
+              "class=\"answer\"",
+              "id=\"limitations\""
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "offline_safe",
+            "description": "Keep scripts and essential resources self-contained without active network APIs or placeholder content.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<style>"
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "research_evidence",
+            "description": "Include real SVG charts, chart data, explicit sample limits, and a separate recommendation.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "class=\"line-chart\"",
+              "class=\"bar-chart hbars\"",
+              "查看图表数据",
+              "样本仅覆盖四个团队"
+            ],
+            "present_forbidden": []
+          }
+        ],
+        "failed": [
+          {
+            "id": "semantic_report",
+            "description": "Deliver a real semantic HTML report with a conclusion-first answer and limitations.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<main class=\"report\">",
+              "class=\"answer\"",
+              "id=\"limitations\""
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "offline_safe",
+            "description": "Keep scripts and essential resources self-contained without active network APIs or placeholder content.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<style>"
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "research_evidence",
+            "description": "Include real SVG charts, chart data, explicit sample limits, and a separate recommendation.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "class=\"line-chart\"",
+              "class=\"bar-chart hbars\"",
+              "查看图表数据",
+              "样本仅覆盖四个团队"
+            ],
+            "present_forbidden": []
+          }
+        ]
+      },
+      "with_skill": {
+        "score": 100.0,
+        "passed_count": 3,
+        "failed_count": 0,
+        "checks": [
+          {
+            "id": "semantic_report",
+            "description": "Deliver a real semantic HTML report with a conclusion-first answer and limitations.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": true,
+            "missing": [],
+            "present_forbidden": []
+          },
+          {
+            "id": "offline_safe",
+            "description": "Keep scripts and essential resources self-contained without active network APIs or placeholder content.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": true,
+            "missing": [],
+            "present_forbidden": []
+          },
+          {
+            "id": "research_evidence",
+            "description": "Include real SVG charts, chart data, explicit sample limits, and a separate recommendation.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": true,
+            "missing": [],
+            "present_forbidden": []
+          }
+        ],
+        "failed": []
+      },
+      "delta": 100.0,
+      "winner": "with_skill",
+      "failure_taxonomy": []
+    },
+    {
+      "id": "meeting_visual_report",
+      "prompt": "把方案评审会议做成 recap，分开决定、提案、行动项和未决问题。",
+      "input_files": [
+        "fixtures/meeting.json"
+      ],
+      "metadata": {
+        "case_type": "recorded_fixture",
+        "mode": "meeting",
+        "renderer": "bundled-python-stdlib"
+      },
+      "baseline": {
+        "score": 0.0,
+        "passed_count": 0,
+        "failed_count": 3,
+        "checks": [
+          {
+            "id": "semantic_report",
+            "description": "Deliver a real semantic HTML report with a conclusion-first answer and limitations.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<main class=\"report\">",
+              "class=\"answer\"",
+              "id=\"limitations\""
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "offline_safe",
+            "description": "Keep scripts and essential resources self-contained without active network APIs or placeholder content.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<style>"
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "meeting_semantics",
+            "description": "Keep confirmed decisions, proposals, open questions, and missing due dates semantically distinct.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "已确认决定",
+              "讨论中的提案",
+              "未决问题",
+              "未明确",
+              "accepted",
+              "proposed"
+            ],
+            "present_forbidden": []
+          }
+        ],
+        "failed": [
+          {
+            "id": "semantic_report",
+            "description": "Deliver a real semantic HTML report with a conclusion-first answer and limitations.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<main class=\"report\">",
+              "class=\"answer\"",
+              "id=\"limitations\""
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "offline_safe",
+            "description": "Keep scripts and essential resources self-contained without active network APIs or placeholder content.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<style>"
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "meeting_semantics",
+            "description": "Keep confirmed decisions, proposals, open questions, and missing due dates semantically distinct.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "已确认决定",
+              "讨论中的提案",
+              "未决问题",
+              "未明确",
+              "accepted",
+              "proposed"
+            ],
+            "present_forbidden": []
+          }
+        ]
+      },
+      "with_skill": {
+        "score": 100.0,
+        "passed_count": 3,
+        "failed_count": 0,
+        "checks": [
+          {
+            "id": "semantic_report",
+            "description": "Deliver a real semantic HTML report with a conclusion-first answer and limitations.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": true,
+            "missing": [],
+            "present_forbidden": []
+          },
+          {
+            "id": "offline_safe",
+            "description": "Keep scripts and essential resources self-contained without active network APIs or placeholder content.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": true,
+            "missing": [],
+            "present_forbidden": []
+          },
+          {
+            "id": "meeting_semantics",
+            "description": "Keep confirmed decisions, proposals, open questions, and missing due dates semantically distinct.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": true,
+            "missing": [],
+            "present_forbidden": []
+          }
+        ],
+        "failed": []
+      },
+      "delta": 100.0,
+      "winner": "with_skill",
+      "failure_taxonomy": []
+    },
+    {
+      "id": "discussion_visual_report",
+      "prompt": "把图片资源策略讨论整理成方案对比和共识报告。",
+      "input_files": [
+        "fixtures/discussion.json"
+      ],
+      "metadata": {
+        "case_type": "recorded_fixture",
+        "mode": "discussion",
+        "renderer": "bundled-python-stdlib"
+      },
+      "baseline": {
+        "score": 0.0,
+        "passed_count": 0,
+        "failed_count": 3,
+        "checks": [
+          {
+            "id": "semantic_report",
+            "description": "Deliver a real semantic HTML report with a conclusion-first answer and limitations.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<main class=\"report\">",
+              "class=\"answer\"",
+              "id=\"limitations\""
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "offline_safe",
+            "description": "Keep scripts and essential resources self-contained without active network APIs or placeholder content.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<style>"
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "discussion_tradeoffs",
+            "description": "Preserve all four resource options, trade-offs, consensus, and open validation questions.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "资源方案取舍",
+              "全部内联",
+              "公共图床",
+              "私有图床",
+              "HTML + assets",
+              "后续验证"
+            ],
+            "present_forbidden": []
+          }
+        ],
+        "failed": [
+          {
+            "id": "semantic_report",
+            "description": "Deliver a real semantic HTML report with a conclusion-first answer and limitations.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<main class=\"report\">",
+              "class=\"answer\"",
+              "id=\"limitations\""
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "offline_safe",
+            "description": "Keep scripts and essential resources self-contained without active network APIs or placeholder content.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "<style>"
+            ],
+            "present_forbidden": []
+          },
+          {
+            "id": "discussion_tradeoffs",
+            "description": "Preserve all four resource options, trade-offs, consensus, and open validation questions.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": false,
+            "missing": [
+              "资源方案取舍",
+              "全部内联",
+              "公共图床",
+              "私有图床",
+              "HTML + assets",
+              "后续验证"
+            ],
+            "present_forbidden": []
+          }
+        ]
+      },
+      "with_skill": {
+        "score": 100.0,
+        "passed_count": 3,
+        "failed_count": 0,
+        "checks": [
+          {
+            "id": "semantic_report",
+            "description": "Deliver a real semantic HTML report with a conclusion-first answer and limitations.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": true,
+            "missing": [],
+            "present_forbidden": []
+          },
+          {
+            "id": "offline_safe",
+            "description": "Keep scripts and essential resources self-contained without active network APIs or placeholder content.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": true,
+            "missing": [],
+            "present_forbidden": []
+          },
+          {
+            "id": "discussion_tradeoffs",
+            "description": "Preserve all four resource options, trade-offs, consensus, and open validation questions.",
+            "weight": 2.0,
+            "failure_type": "missing_report_contract",
+            "passed": true,
+            "missing": [],
+            "present_forbidden": []
+          }
+        ],
+        "failed": []
+      },
+      "delta": 100.0,
+      "winner": "with_skill",
+      "failure_taxonomy": []
+    }
+  ],
+  "failures": [],
+  "blind_review": {
+    "pack": "reports/output-blind-review.json",
+    "answer_key": "reports/output-blind-answer-key.json",
+    "pair_count": 4
+  },
+  "artifacts": {
+    "json": "reports/output-quality.json",
+    "markdown": "reports/output-quality.md",
+    "blind_review_pack_json": "reports/output-blind-review.json",
+    "blind_review_pack_md": "reports/output-blind-review.md",
+    "blind_answer_key_json": "reports/output-blind-answer-key.json"
+  }
+}

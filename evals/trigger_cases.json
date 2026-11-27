@@ -1,0 +1,43 @@
+{
+  "recommended_threshold": 0.6,
+  "description_required_concepts": ["report", "action", "html", "content", "visual", "delivery"],
+  "positive_concepts": {
+    "report": ["report", "报告", "recap", "brief", "可视化报告"],
+    "action": ["convert", "transform", "create", "generate", "restructure", "转换", "生成", "重构", "美化", "整理成"],
+    "html": ["html", "single-file", "single file", "离线", "网页报告"],
+    "content": ["document", "text", "markdown", "meeting", "discussion", "research", "文档", "文字", "会议", "讨论", "研究"],
+    "visual": ["visual", "chart", "table", "diagram", "可视化", "图表", "表格", "图解"],
+    "delivery": ["share", "quickshare", "offline", "deliver", "分享", "交付", "链接"]
+  },
+  "negative_patterns": ["只要摘要", "只润色", "single chart", "单张图", "ppt", "pdf", "dashboard", "重新研究", "原样转换", "只上传已有 HTML"],
+  "should_trigger": [
+    {"text": "把这个在线文档美化并整理成可视化 HTML 报告，保留表格和海报。", "family": "online_document"},
+    {"text": "将本地 Markdown 和文字材料重构成一个离线单文件 HTML 报告。", "family": "local_markdown"},
+    {"text": "把这份 AI 研究生成结论先行的可视化研究报告，包含图表和来源。", "family": "research_report"},
+    {"text": "把会议记录做成 HTML recap，区分决定、行动项和未决问题。", "family": "meeting_recap"},
+    {"text": "把沟通讨论整理成方案对比报告，呈现分歧、共识和下一步。", "family": "discussion_report"},
+    {"text": "生成可视化报告并通过 QuickShare 分享链接，图片选择公共图床前问我。", "family": "explicit_share"},
+    {"text": "Create a self-contained visual HTML report from these text tables and images without uploading anything.", "family": "offline_english"},
+    {"text": "Create a responsive visual HTML report from my meeting notes and research with charts and a limitations section.", "family": "mixed_english"},
+    {"text": "把文字截图转成 HTML 表格，把视觉海报保留原图，最后交付离线报告。", "family": "content_aware_images"},
+    {"text": "没有图床 Key，也要把这份文档生成可分享报告；体积过大时让我选资源模式。", "family": "zero_config_fallback"}
+  ],
+  "should_not_trigger": [
+    {"text": "只要摘要这份在线文档，不需要 HTML 或可视化报告。", "family": "summary_only"},
+    {"text": "只润色这段会议结论，不要重排或生成页面。", "family": "prose_only"},
+    {"text": "把这些数字画成 single chart，不做完整报告。", "family": "single_chart"},
+    {"text": "把研究报告做成 PPT 和 PDF。", "family": "deck_pdf"},
+    {"text": "开发一个带实时筛选和权限管理的 Dashboard。", "family": "dashboard_app"},
+    {"text": "重新研究这个市场，再给我结论，不需要整理已有材料。", "family": "fresh_research"},
+    {"text": "将 Markdown 原样转换成 HTML，保持所有文字和结构不变。", "family": "literal_conversion"},
+    {"text": "只上传已有 HTML 到 QuickShare，不要创建或修改内容。", "family": "quickshare_only"}
+  ],
+  "near_neighbor": [
+    {"text": "读取这个飞书文档并总结重点。", "family": "read_summary"},
+    {"text": "为这组运营数据选择一张合适的折线图。", "family": "chart_only"},
+    {"text": "把这份会议记录提炼成一段文字纪要。", "family": "meeting_prose"},
+    {"text": "把已有报告文件上传到图床并返回直链。", "family": "image_upload_only"},
+    {"text": "为这项研究设计一套横版网页 PPT。", "family": "presentation"},
+    {"text": "对这个产品开展系统性深度研究并输出 PDF。", "family": "research_pdf"}
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "ok": true,
+  "threshold": 0.6,
+  "description_concepts": [
+    "action",
+    "content",
+    "delivery",
+    "html",
+    "report",
+    "visual"
+  ],
+  "missing_description_concepts": [],
+  "summary": {
+    "total": 24,
+    "passed": 24,
+    "false_positive": 0,
+    "false_negative": 0,
+    "pass_rate": 1.0
+  },
+  "failures": [],
+  "results": {
+    "should_trigger": [
+      {
+        "prompt": "把这个在线文档美化并整理成可视化 HTML 报告，保留表格和海报。",
+        "family": "online_document",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 1.0,
+        "matched_concepts": [
+          "action",
+          "content",
+          "html",
+          "report",
+          "visual"
+        ],
+        "negative_pattern": null,
+        "explicit_activation": null
+      },
+      {
+        "prompt": "将本地 Markdown 和文字材料重构成一个离线单文件 HTML 报告。",
+        "family": "local_markdown",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.8,
+        "matched_concepts": [
+          "action",
+          "content",
+          "html",
+          "report"
+        ],
+        "negative_pattern": null,
+        "explicit_activation": null
+      },
+      {
+        "prompt": "把这份 AI 研究生成结论先行的可视化研究报告，包含图表和来源。",
+        "family": "research_report",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.8,
+        "matched_concepts": [
+          "action",
+          "content",
+          "report",
+          "visual"
+        ],
+        "negative_pattern": null,
+        "explicit_activation": null
+      },
+      {
+        "prompt": "把会议记录做成 HTML recap，区分决定、行动项和未决问题。",
+        "family": "meeting_recap",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.6,
+        "matched_concepts": [
+          "content",
+          "html",
+          "report"
+        ],
+        "negative_pattern": null,
+        "explicit_activation": null
+      },
+      {
+        "prompt": "把沟通讨论整理成方案对比报告，呈现分歧、共识和下一步。",
+        "family": "discussion_report",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.6,
+        "matched_concepts": [
+          "action",
+          "content",
+          "report"
+        ],
+        "negative_pattern": null,
+        "explicit_activation": null
+      },
+      {
+        "prompt": "生成可视化报告并通过 QuickShare 分享链接，图片选择公共图床前问我。",
+        "family": "explicit_share",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.8,
+        "matched_concepts": [
+          "action",
+          "delivery",
+          "report",
+          "visual"
+        ],
+        "negative_pattern": null,
+        "explicit_activation": null
+      },
+      {
+        "prompt": "Create a self-contained visual HTML report from these text tables and images without uploading anything.",
+        "family": "offline_english",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 1.0,
+        "matched_concepts": [
+          "action",
+          "content",
+          "html",
+          "report",
+          "visual"
+        ],
+        "negative_pattern": null,
+        "explicit_activation": null
+      },
+      {
+        "prompt": "Create a responsive visual HTML report from my meeting notes and research with charts and a limitations section.",
+        "family": "mixed_english",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 1.0,
+        "matched_concepts": [
+          "action",
+          "content",
+          "html",
+          "report",
+          "visual"
+        ],
+        "negative_pattern": null,
+        "explicit_activation": null
+      },
+      {
+        "prompt": "把文字截图转成 HTML 表格，把视觉海报保留原图，最后交付离线报告。",
+        "family": "content_aware_images",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 1.0,
+        "matched_concepts": [
+          "content",
+          "delivery",
+          "html",
+          "report",
+          "visual"
+        ],
+        "negative_pattern": null,
+        "explicit_activation": null
+      },
+      {
+        "prompt": "没有图床 Key，也要把这份文档生成可分享报告；体积过大时让我选资源模式。",
+        "family": "zero_config_fallback",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.8,
+        "matched_concepts": [
+          "action",
+          "content",
+          "delivery",
+          "report"
+        ],
+        "negative_pattern": null,
+        "explicit_activation": null
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "只要摘要这份在线文档，不需要 HTML 或可视化报告。",
+        "family": "summary_only",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.8,
+        "matched_concepts": [
+          "content",
+          "html",
+          "report",
+          "visual"
+        ],
+        "negative_pattern": "只要摘要",
+        "explicit_activation": null
+      },
+      {
+        "prompt": "只润色这段会议结论，不要重排或生成页面。",
+        "family": "prose_only",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.4,
+        "matched_concepts": [
+          "action",
+          "content"
+        ],
+        "negative_pattern": "只润色",
+        "explicit_activation": null
+      },
+      {
+        "prompt": "把这些数字画成 single chart，不做完整报告。",
+        "family": "single_chart",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.4,
+        "matched_concepts": [
+          "report",
+          "visual"
+        ],
+        "negative_pattern": "single chart",
+        "explicit_activation": null
+      },
+      {
+        "prompt": "把研究报告做成 PPT 和 PDF。",
+        "family": "deck_pdf",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.4,
+        "matched_concepts": [
+          "content",
+          "report"
+        ],
+        "negative_pattern": "ppt",
+        "explicit_activation": null
+      },
+      {
+        "prompt": "开发一个带实时筛选和权限管理的 Dashboard。",
+        "family": "dashboard_app",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.0,
+        "matched_concepts": [],
+        "negative_pattern": "dashboard",
+        "explicit_activation": null
+      },
+      {
+        "prompt": "重新研究这个市场，再给我结论，不需要整理已有材料。",
+        "family": "fresh_research",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.2,
+        "matched_concepts": [
+          "content"
+        ],
+        "negative_pattern": "重新研究",
+        "explicit_activation": null
+      },
+      {
+        "prompt": "将 Markdown 原样转换成 HTML，保持所有文字和结构不变。",
+        "family": "literal_conversion",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.6,
+        "matched_concepts": [
+          "action",
+          "content",
+          "html"
+        ],
+        "negative_pattern": "原样转换",
+        "explicit_activation": null
+      },
+      {
+        "prompt": "只上传已有 HTML 到 QuickShare，不要创建或修改内容。",
+        "family": "quickshare_only",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.4,
+        "matched_concepts": [
+          "delivery",
+          "html"
+        ],
+        "negative_pattern": "只上传已有 HTML",
+        "explicit_activation": null
+      }
+    ],
+    "near_neighbor": [
+      {
+        "prompt": "读取这个飞书文档并总结重点。",
+        "family": "read_summary",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.2,
+        "matched_concepts": [
+          "content"
+        ],
+        "negative_pattern": null,
+        "explicit_activation": null
+      },
+      {
+        "prompt": "为这组运营数据选择一张合适的折线图。",
+        "family": "chart_only",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.0,
+        "matched_concepts": [],
+        "negative_pattern": null,
+        "explicit_activation": null
+      },
+      {
+        "prompt": "把这份会议记录提炼成一段文字纪要。",
+        "family": "meeting_prose",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.2,
+        "matched_concepts": [
+          "content"
+        ],
+        "negative_pattern": null,
+        "explicit_activation": null
+      },
+      {
+        "prompt": "把已有报告文件上传到图床并返回直链。",
+        "family": "image_upload_only",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.2,
+        "matched_concepts": [
+          "report"
+        ],
+        "negative_pattern": null,
+        "explicit_activation": null
+      },
+      {
+        "prompt": "为这项研究设计一套横版网页 PPT。",
+        "family": "presentation",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.2,
+        "matched_concepts": [
+          "content"
+        ],
+        "negative_pattern": "ppt",
+        "explicit_activation": null
+      },
+      {
+        "prompt": "对这个产品开展系统性深度研究并输出 PDF。",
+        "family": "research_pdf",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.2,
+        "matched_concepts": [
+          "content"
+        ],
+        "negative_pattern": "pdf",
+        "explicit_activation": null
+      }
+    ]
+  }
+}

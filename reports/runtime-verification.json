@@ -1,0 +1,222 @@
+{
+  "ok": true,
+  "verified_at": "2026-11-26",
+  "evidence_scope": "local deterministic tests, real generated fixtures, real Chromium rendering, agent screenshot review, and a real-data trial on private trial documents (URLs redacted); not provider-backed model evidence",
+  "unit_and_contract_tests": {
+    "status": "pass",
+    "commands": [
+      "python3 tests/test_report.py -v",
+      "python3 tests/test_adapters.py -v",
+      "python3 evals/test_contract.py -v"
+    ],
+    "passed": 21,
+    "failed": 0,
+    "coverage": [
+      "four modes and three themes",
+      "deterministic builds",
+      "bar sorting, nice axis ticks, and no scientific notation",
+      "offline and local assets",
+      "inline budget failure",
+      "anonymous public upload confirmation",
+      "remote image policy including offline/local/inline provider flags",
+      "HTML/script injection escaping",
+      "missing alt and invalid chart data",
+      "Namoo missing-key fail-closed behavior",
+      "QuickShare capability and idempotency behavior with mocked HTTP",
+      "single entrypoint and no external Skill renderer dependency",
+      "candidate/canonical two-approval contract",
+      "ddmc theme tokens and semantic tone rendering for tables, metrics, and actions",
+      "diverging bars follow metric direction (good_when up/down) and grouped/donut/sparkline shapes",
+      "highlight columns bold cells; invalid tone and unknown highlight columns are rejected",
+      "borderless soft blocks (no left/top accent borders), pill badges across summary/metrics/cards/tables/actions, restrained inline bold/color emphasis, and sparkline polyline fill regression"
+    ]
+  },
+  "fixture_builds": {
+    "status": "pass",
+    "modes": [
+      "document",
+      "research",
+      "meeting",
+      "discussion"
+    ],
+    "offline_structural_checks_passed": 4,
+    "offline_structural_checks_failed": 0,
+    "browser_reviewed_themes": [
+      "editorial",
+      "brief",
+      "contrast"
+    ]
+  },
+  "real_data_trial": {
+    "status": "pass",
+    "source": "private local trial corpus (redacted); processing stayed local until explicit sharing was requested",
+    "reports": [
+      {
+        "mode": "meeting",
+        "source_kind": "biweekly meeting record with garbled PK tables",
+        "asset_mode": "offline",
+        "bytes": 46900,
+        "tables": 13,
+        "svg_charts": 3
+      },
+      {
+        "mode": "research",
+        "source_kind": "UE analysis with profit bridge, top/bottom rankings, forecasts",
+        "asset_mode": "offline",
+        "bytes": 56000,
+        "tables": 13,
+        "svg_charts": 5
+      },
+      {
+        "mode": "discussion",
+        "source_kind": "competitive response proposal with action plan",
+        "asset_mode": "offline",
+        "bytes": 22000,
+        "tables": 4,
+        "svg_charts": 0
+      },
+      {
+        "mode": "document",
+        "source_kind": "project index README with two multi-megabyte posters",
+        "asset_mode": "local",
+        "bytes": 29000,
+        "local_assets": 2
+      }
+    ],
+    "structural_checks": "4/4 pass, zero warnings",
+    "browser": "agent-browser Chromium offline, 1440 and 390 viewports, 0 page overflow, 0 broken images, 1 h1 each",
+    "inline_budget_guard": "offline build with --max-inline-bytes 2000000 stopped with an explicit error for the 3.8 MB poster; no silent public upload",
+    "defects_found_and_fixed_during_review": [
+      "mobile tables squeezed text into one-character columns; cells now keep a minimum width so the wrapper scrolls",
+      "line-chart axis labels used scientific notation and uneven ticks; ticks now use 1/2/2.5/5 steps with thousands separators",
+      "bar charts followed input order; now sorted by value unless order=input",
+      "portrait posters filled the desktop viewport height; capped at 85vh",
+      "contents list listed every titled table; now lists chapter headings when two or more exist"
+    ],
+    "after_fix_verification": "all four reports rebuilt, structural checks 4/4, screenshots re-reviewed at both viewports",
+    "live_publishing": {
+      "status": "pass",
+      "requested_by_user": true,
+      "urls_redacted_for_public_release": true,
+      "quickshare_v1": {
+        "status": "pass",
+        "report_count": 4,
+        "modes": [
+          "meeting",
+          "research",
+          "discussion",
+          "document"
+        ],
+        "http_status": 200,
+        "iframe_heading_accessible": true
+      },
+      "image_host": {
+        "provider": "namoo",
+        "poster_count": 2,
+        "http_status": 200,
+        "content_type": "image/png",
+        "total_bytes": 6860897
+      },
+      "cleanup": "temporary local test directories removed after verification; private trial share URLs redacted before public repository release",
+      "quickshare_v2_ddmc": {
+        "status": "pass",
+        "requested_by_user": true,
+        "theme": "ddmc",
+        "report_count": 4,
+        "modes": [
+          "meeting",
+          "research",
+          "discussion",
+          "document"
+        ],
+        "http_status": 200,
+        "images": "two posters reused earlier hosted URLs (HTTP 200); no re-upload",
+        "defect_fixed_during_review": "diverging/plain bar labels could overlap a full-length bar; label column moved beyond the bar area with a regression-free rebuild and screenshot re-check"
+      },
+      "quickshare_v3_borderless_pills": {
+        "status": "pass",
+        "requested_by_user": true,
+        "theme": "ddmc",
+        "report_count": 4,
+        "modes": [
+          "meeting",
+          "research",
+          "discussion",
+          "document"
+        ],
+        "http_status": 200,
+        "images": "two posters reused earlier hosted URLs (HTTP 200); no re-upload",
+        "defect_fixed_during_review": "donut SVG viewBox width widened from 420 to 600 so right-side Chinese legend text never clips; re-built and screenshot re-verified"
+      }
+    }
+  },
+  "trigger_eval": {
+    "status": "pass",
+    "evidence_kind": "deterministic lexical smoke test",
+    "passed": 24,
+    "total": 24,
+    "false_positive": 0,
+    "false_negative": 0,
+    "report": "reports/trigger-eval.json"
+  },
+  "recorded_output_eval": {
+    "status": "pass",
+    "evidence_kind": "recorded_fixture",
+    "with_skill_pass_rate": 100,
+    "baseline_pass_rate": 0,
+    "cases": 4,
+    "regressions": 0,
+    "report": "reports/output-quality.json",
+    "limitation": "Static recorded outputs and assertions are not provider-backed or human preference evidence. Blind packs remain unreviewed."
+  },
+  "real_browser_review": {
+    "status": "pass",
+    "runner": "agent-browser Chromium with offline mode and reduced motion",
+    "viewports": [
+      1440,
+      390
+    ],
+    "fixture_screenshots_reviewed": 9,
+    "real_data_viewport_screenshots_reviewed": 26,
+    "page_horizontal_overflow_count": 0,
+    "broken_image_count": 0,
+    "h1_count_per_report": 1,
+    "screenshots": "temporary evidence under local temp directories; not shipped as package assets"
+  },
+  "optional_browser_script": {
+    "status": "BLOCKED",
+    "command": "python3 scripts/browser_check.py <report>.html --offline",
+    "reason": "Playwright is not installed in the creation environment",
+    "mitigation": "The same final files were rendered and reviewed through agent-browser Chromium instead. This is not recorded as a Playwright PASS."
+  },
+  "not_performed": [
+    "provider-backed model behavior eval",
+    "human blind A/B review",
+    "isolated clean installation",
+    "cross-platform runtime verification"
+  ],
+  "design_iteration_2026_11_26": {
+    "status": "pass",
+    "request": "bold sans-serif titles, lighter one-size-smaller deck, ddmc palette with good/medium/bad emphasis, more SVG figures, dense-table emphasis for YoY/MoM",
+    "changes": [
+      "h1/h2/h3/answer/metric/quote typography switched to weighted sans; deck 17px muted",
+      "ddmc theme: accent #009999 on pale-cyan blocks; good=#009999 cyan, medium=#F37021 Hermès orange, bad=#B5322E cinnabar red",
+      "cell objects {text,tone,strong,sparkline}; highlight[] columns; actions status auto-toned",
+      "new SVG blocks: diverging_bars (good_when up/down), grouped_bars, donut (true ring paths), sparkline cells",
+      "dense-table guidance added to visual-language.md and report-ir.md",
+      "defect found in preview: donut stroked arcs left a gap; rewritten as closed ring segments with even gaps"
+    ],
+    "preview": "agent-browser Chromium, 1440 and 390, zero overflow; 17 screenshots reviewed across four real reports"
+  },
+  "design_iteration_2026_11_26_v2": {
+    "status": "pass",
+    "request": "remove left/top accent borders on color blocks, support pill badges for key numbers and keywords, and support restrained inline bold or colored text emphasis",
+    "changes": [
+      "removed border-left, border-top 3px, and inset 3px left bar from callouts, metrics, answer, quote, highlighted headers, and toned table cells",
+      "added pill badge system (.pill, .pill-row) across summary_pills, pills block, metrics[].pill, cards[].pills, table cell pill/runs, actions status, and inline runs",
+      "added restrained inline bold (strong) and colored text emphasis (accent / tone) with usage limits documented in visual-language.md and report-ir.md",
+      "fixed CSS bug caught during screenshot review where toned sparkline polylines inherited fill color instead of fill: none"
+    ],
+    "preview": "agent-browser Chromium offline, 1440 and 390 viewports, zero overflow; 7 screenshots reviewed before and after sparkline fix"
+  }
+}

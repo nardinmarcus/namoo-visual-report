@@ -1,0 +1,130 @@
+{
+  "generated_by": "scripts/browser_check.py --offline --engine auto",
+  "note": "Bundled fixtures built with this candidate; screenshots were written to a temporary directory and reviewed, not stored.",
+  "runs": [
+    {
+      "fixture": "evals/fixtures/document.json",
+      "structural_ok": true,
+      "status": "PASS",
+      "engine": "chromium-cli",
+      "limits": [
+        "probe runs in a temporary harness copy, not the delivered file",
+        "network requests are read from resource timing, not intercepted",
+        "screenshots narrower than 500px carry a grey margin on the right"
+      ],
+      "viewports": [
+        {
+          "name": "mobile",
+          "viewport": 390,
+          "scrollWidth": 390,
+          "scrollHeight": 2090,
+          "brokenImages": [],
+          "errors": [],
+          "remote_requests": []
+        },
+        {
+          "name": "desktop",
+          "viewport": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 2334,
+          "brokenImages": [],
+          "errors": [],
+          "remote_requests": []
+        }
+      ]
+    },
+    {
+      "fixture": "evals/fixtures/research.json",
+      "structural_ok": true,
+      "status": "PASS",
+      "engine": "chromium-cli",
+      "limits": [
+        "probe runs in a temporary harness copy, not the delivered file",
+        "network requests are read from resource timing, not intercepted",
+        "screenshots narrower than 500px carry a grey margin on the right"
+      ],
+      "viewports": [
+        {
+          "name": "mobile",
+          "viewport": 390,
+          "scrollWidth": 390,
+          "scrollHeight": 2176,
+          "brokenImages": [],
+          "errors": [],
+          "remote_requests": []
+        },
+        {
+          "name": "desktop",
+          "viewport": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 2213,
+          "brokenImages": [],
+          "errors": [],
+          "remote_requests": []
+        }
+      ]
+    },
+    {
+      "fixture": "evals/fixtures/meeting.json",
+      "structural_ok": true,
+      "status": "PASS",
+      "engine": "chromium-cli",
+      "limits": [
+        "probe runs in a temporary harness copy, not the delivered file",
+        "network requests are read from resource timing, not intercepted",
+        "screenshots narrower than 500px carry a grey margin on the right"
+      ],
+      "viewports": [
+        {
+          "name": "mobile",
+          "viewport": 390,
+          "scrollWidth": 390,
+          "scrollHeight": 2013,
+          "brokenImages": [],
+          "errors": [],
+          "remote_requests": []
+        },
+        {
+          "name": "desktop",
+          "viewport": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 1744,
+          "brokenImages": [],
+          "errors": [],
+          "remote_requests": []
+        }
+      ]
+    },
+    {
+      "fixture": "evals/fixtures/discussion.json",
+      "structural_ok": true,
+      "status": "PASS",
+      "engine": "chromium-cli",
+      "limits": [
+        "probe runs in a temporary harness copy, not the delivered file",
+        "network requests are read from resource timing, not intercepted",
+        "screenshots narrower than 500px carry a grey margin on the right"
+      ],
+      "viewports": [
+        {
+          "name": "mobile",
+          "viewport": 390,
+          "scrollWidth": 390,
+          "scrollHeight": 1919,
+          "brokenImages": [],
+          "errors": [],
+          "remote_requests": []
+        },
+        {
+          "name": "desktop",
+          "viewport": 1440,
+          "scrollWidth": 1440,
+          "scrollHeight": 1824,
+          "brokenImages": [],
+          "errors": [],
+          "remote_requests": []
+        }
+      ]
+    }
+  ]
+}

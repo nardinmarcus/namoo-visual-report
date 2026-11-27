@@ -1,0 +1,15 @@
+{
+  "mode": "meeting",
+  "title": "报告 Skill 首次方案评审会",
+  "summary": "会议确认先交付离线可用的单文件渲染器，图片托管和公开分享均作为显式可选能力。",
+  "description": "区分已确认决定、待办事项与仍需验证的问题。",
+  "meta": {"日期": "2026-11-26", "参会": "产品与工程代表"},
+  "blocks": [
+    {"type": "decisions", "title": "已确认决定", "items": [{"title": "渲染器随包交付", "status": "accepted", "text": "CSS、JavaScript、SVG 和构建脚本均放在 Skill 内。"}, {"title": "默认离线生成", "status": "accepted", "text": "没有图床配置时仍能生成完整 HTML。"}]},
+    {"type": "cards", "title": "讨论中的提案", "items": [{"title": "匿名公共图床", "status": "proposed", "text": "仅作为用户明确选择的后端，不做静默降级。"}]},
+    {"type": "actions", "title": "行动项", "items": [{"action": "完成四类报告 fixture 与浏览器检查", "owner": "工程", "due": "本周内", "status": "open"}, {"action": "复核公开分享时的隐私提示", "owner": "产品", "status": "open"}]},
+    {"type": "open_questions", "title": "未决问题", "items": ["QuickShare 对超大内联图片的实际限制仍需通过真实服务验证。", "复杂关系图是否需要随包 vendor 图解库尚无结论。"]}
+  ],
+  "sources": [{"title": "方案评审会议记录"}],
+  "limitations": ["部分行动项未指定截止日期，报告保留为未明确。"]
+}

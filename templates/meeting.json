@@ -1,0 +1,8 @@
+{
+  "mode": "meeting",
+  "theme": "brief",
+  "eyebrow": {
+    "zh": "会议纪要",
+    "en": "MEETING RECAP"
+  }
+}
